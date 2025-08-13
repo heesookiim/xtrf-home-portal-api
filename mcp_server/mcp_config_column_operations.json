@@ -1,0 +1,40 @@
+{
+  "server": {
+    "url": "https://presentation.s.xtrf.eu/home-api"
+  },
+  "authentication": [
+  {
+    "schema_parameters": {
+      "in": "header"
+    },
+    "type": "apiKey",
+    "value": "API_KEY"
+  }
+],
+  "operations": [
+  {
+    "description": "Updates all view\u0027s information (ie. name, columns, filters, etc).",
+    "name": "update"
+  },
+  {
+    "description": "Returns columns defined in view.",
+    "name": "get_columns"
+  },
+  {
+    "description": "Updates columns in view.",
+    "name": "update_columns"
+  },
+  {
+    "description": "Deletes a single column from view.",
+    "name": "delete_column"
+  },
+  {
+    "description": "Returns column\u0027s specific settings. For example when column describes money amount we can decide whether it should display currency or not.",
+    "name": "get_column_settings"
+  },
+  {
+    "description": "Updates column\u0027s specific settings. For example when column describes money amount we can decide whether it should display currency or not.",
+    "name": "update_column_settings"
+  }
+]
+}

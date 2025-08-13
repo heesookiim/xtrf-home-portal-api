@@ -1,0 +1,116 @@
+{
+  "server": {
+    "url": "https://presentation.s.xtrf.eu/home-api"
+  },
+  "authentication": [
+  {
+    "schema_parameters": {
+      "in": "header"
+    },
+    "type": "apiKey",
+    "value": "API_KEY"
+  }
+],
+  "operations": [
+  {
+    "description": "Creates a new client. All available fields are presented in PUT request.\u003cp\u003e   Required fields:   \u003cul\u003e     \u003cli\u003ename\u003c/li\u003e     \u003cli\u003efullName\u003c/li\u003e     \u003cli\u003econtact -\u003e emails -\u003e primary\u003c/li\u003e   \u003c/ul\u003e \u003c/p\u003e",
+    "name": "create_3"
+  },
+  {
+    "description": "Generates a single use sign-in token for the customer person found for given login or e-mail. Returns \u0027url\u0027 and \u0027token\u0027 which allows to sign-in to customer portal as this person. Token is valid for two minutes and can be used only once. To sign-in to customer portal you should post \u0027token\u0027 provided as the \u0027accessToken\u0027 form param to the \u0027url\u0027 using POST method.Detailed description is available in the Customer API \u003ca href=\"/api-doc/customer-api/authentication\"\u003eauthentication\u003c/a\u003e.",
+    "name": "generate_single_use_sign_in_token"
+  },
+  {
+    "description": "Removes a person.",
+    "name": "delete_3"
+  },
+  {
+    "description": "Returns person details.",
+    "name": "get_by_id_1"
+  },
+  {
+    "description": "Only specified fields will be changed. One may not specify embeddable fields here - use separate API calls for updating them.",
+    "name": "update_1"
+  },
+  {
+    "description": "Returns contact of a given person.",
+    "name": "get_contact"
+  },
+  {
+    "description": "Updates contact of a given person. Sets that this person uses specific address and contact (not the one from customer).",
+    "name": "update_contact"
+  },
+  {
+    "description": "Removes a client.",
+    "name": "delete_5"
+  },
+  {
+    "description": "Only specified fields will be changed (id is required). One may not specify embeddable fields here - use separate API calls for updating them.",
+    "name": "update_2"
+  },
+  {
+    "description": "Returns persons\u0027 internal identifiers.",
+    "name": "get_all_ids_4"
+  },
+  {
+    "description": "Removes a person.",
+    "name": "delete_8"
+  },
+  {
+    "description": "Returns person details.",
+    "name": "get_by_id_4"
+  },
+  {
+    "description": "Sends invitation to Vendor Portal.",
+    "name": "send_invitations"
+  },
+  {
+    "description": "This method can be used to determine if hooks are supported.",
+    "name": "are_hooks_supported"
+  },
+  {
+    "description": "Returns custom fields of a given task.",
+    "name": "get_custom_fields_7"
+  },
+  {
+    "description": "Returns list of simple users representations",
+    "name": "get_all_names_with_ids_1"
+  },
+  {
+    "description": "Returns currently signed in user details.",
+    "name": "get_me"
+  },
+  {
+    "description": "Returns time zone preferred by user currently signed in.",
+    "name": "get_time_zone"
+  },
+  {
+    "description": "Returns user details.",
+    "name": "get_by_id_6"
+  },
+  {
+    "description": "Updates an existing user.",
+    "name": "update_3"
+  },
+  {
+    "description": "Returns custom fields of a given user.",
+    "name": "get_custom_fields_4"
+  },
+  {
+    "description": "Updates custom fields of a given user.",
+    "name": "update_custom_fields_2"
+  },
+  {
+    "description": "Returns custom field of a given user.",
+    "name": "get_custom_field_1"
+  },
+  {
+    "description": "Updates given custom field of a given user.",
+    "name": "update_custom_field_1"
+  },
+  {
+    "description": "Sets user\u0027s password to a new value.",
+    "name": "change_password"
+  }
+]
+}

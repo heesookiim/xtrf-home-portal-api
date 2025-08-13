@@ -1,0 +1,24 @@
+{
+  "server": {
+    "url": "https://presentation.s.xtrf.eu/home-api"
+  },
+  "authentication": [
+  {
+    "schema_parameters": {
+      "in": "header"
+    },
+    "type": "apiKey",
+    "value": "API_KEY"
+  }
+],
+  "operations": [
+  {
+    "description": "Removes a customer price list.",
+    "name": "delete_4"
+  },
+  {
+    "description": "Removes a provider price list.",
+    "name": "delete_9"
+  }
+]
+}

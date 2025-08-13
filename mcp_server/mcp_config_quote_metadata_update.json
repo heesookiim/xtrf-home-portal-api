@@ -1,0 +1,100 @@
+{
+  "server": {
+    "url": "https://presentation.s.xtrf.eu/home-api"
+  },
+  "authentication": [
+  {
+    "schema_parameters": {
+      "in": "header"
+    },
+    "type": "apiKey",
+    "value": "API_KEY"
+  }
+],
+  "operations": [
+  {
+    "description": "Returns quotes\u0027 internal identifiers.",
+    "name": "get_all_ids_7"
+  },
+  {
+    "description": "Removes a quote.",
+    "name": "delete_13"
+  },
+  {
+    "description": "Returns quote details. If the specified quote ID refers to Smart Quote, 400 Bad Request is returned instead.",
+    "name": "get_by_id_8"
+  },
+  {
+    "description": "Returns custom fields of a given quote.",
+    "name": "get_custom_fields_6"
+  },
+  {
+    "description": "Updates custom fields of a given quote.",
+    "name": "update_custom_fields_4"
+  },
+  {
+    "description": "Returns dates of a given quote.",
+    "name": "get_dates_2"
+  },
+  {
+    "description": "Creates a new Smart Quote. If the specified service ID refers to Classic Quote, 400 Bad Request is returned instead.",
+    "name": "create_7"
+  },
+  {
+    "description": "Returns quote details. If the specified quote ID refers to Classic Quote, 400 Bad Request is returned instead.",
+    "name": "get_by_id_10"
+  },
+  {
+    "description": "Updates Business Days for a quote.",
+    "name": "update_business_days"
+  },
+  {
+    "description": "Updates Client Contacts for a quote.",
+    "name": "update_contacts_3"
+  },
+  {
+    "description": "Updates Client Notes for a quote.",
+    "name": "update_client_notes_1"
+  },
+  {
+    "description": "Updates Client Reference Number for a quote.",
+    "name": "update_client_reference_number_1"
+  },
+  {
+    "description": "Updates a custom field with a specified key in a quote.",
+    "name": "update_custom_field_3"
+  },
+  {
+    "description": "Updates Expected Delivery Date for a quote.",
+    "name": "update_expected_delivery_date"
+  },
+  {
+    "description": "Adds files to the quote as added by PM. The files have to be uploaded beforehand (see \"POST v2/quotes/{quoteId}/files/upload\" operation). The following properties can be specified for each file:\u003cul\u003e\u003cli\u003ecategory (required, 400 Bad Request is returned otherwise)\u003c/li\u003e\u003cli\u003elanguageIds \u2013 when the file category depends on a list of languages\u003c/li\u003e\u003cli\u003elanguageCombinationIds \u2013 when the file category depends on a list of language combinations\u003c/li\u003e\u003c/ul\u003e",
+    "name": "add_files_2"
+  },
+  {
+    "description": "Updates Internal Notes for a quote.",
+    "name": "update_internal_notes_1"
+  },
+  {
+    "description": "Updates Quote Expiry Date for a quote.",
+    "name": "update_quote_expiry"
+  },
+  {
+    "description": "Updates source language for a quote.",
+    "name": "update_source_language_1"
+  },
+  {
+    "description": "Updates specialization for a quote.",
+    "name": "update_specialization_1"
+  },
+  {
+    "description": "Updates target languages for a quote.",
+    "name": "update_target_languages_1"
+  },
+  {
+    "description": "Updates volume for a quote.",
+    "name": "update_volume_1"
+  }
+]
+}

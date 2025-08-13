@@ -1,0 +1,56 @@
+{
+  "server": {
+    "url": "https://presentation.s.xtrf.eu/home-api"
+  },
+  "authentication": [
+  {
+    "schema_parameters": {
+      "in": "header"
+    },
+    "type": "apiKey",
+    "value": "API_KEY"
+  }
+],
+  "operations": [
+  {
+    "description": "Lists all client invoices in all statuses (including not ready and drafts) that have been updated since a specific date.",
+    "name": "get_all"
+  },
+  {
+    "description": "Returns client invoice details.",
+    "name": "get_by_id"
+  },
+  {
+    "description": "Returns payment terms of a given client invoice.",
+    "name": "get_payment_terms"
+  },
+  {
+    "description": "Adds a new payment to the client invoice. The invoice payment status (Not Paid, Partially Paid, Fully Paid) is automatically recalculated.",
+    "name": "create_payment"
+  },
+  {
+    "description": "Lists all vendor invoices in all statuses (including not ready and drafts) that have been updated since a specific date.",
+    "name": "get_all_2"
+  },
+  {
+    "description": "Changes invoice status to given status.",
+    "name": "set_status"
+  },
+  {
+    "description": "Changes job status if possible (400 Bad Request is returned otherwise). The status has to be specified using one of the following keys:\u003cul\u003e\u003cli\u003eOPEN \u2013 available when the job has one of the following statuses: ACCEPTED, CANCELED\u003c/li\u003e\u003cli\u003eACCEPTED \u2013 available when the job has one of the following statuses: OPEN (Vendor and dates have to be set before calling the operation), STARTED\u003c/li\u003e\u003cli\u003eSTARTED \u2013 available when the job has one of the following statuses: ACCEPTED, READY\u003c/li\u003e\u003cli\u003eREADY \u2013 available when the job has one of the following statuses: STARTED\u003c/li\u003e\u003cli\u003eCANCELLED \u2013 available when the job has one of the following statuses: OPEN, ACCEPTED, STARTED, OFFERS_SENT\u003c/li\u003e\u003cli\u003eOFFERS_SENT \u2013 not available as a target status for this operation\u003c/li\u003e\u003c/ul\u003e",
+    "name": "change_status"
+  },
+  {
+    "description": "Changes job status if possible (400 Bad Request is returned otherwise). The status has to be specified using one of the following keys:\u003cul\u003e\u003cli\u003eOPEN \u2013 available when the job has one of the following statuses: ACCEPTED, CANCELED\u003c/li\u003e\u003cli\u003eACCEPTED \u2013 available when the job has one of the following statuses: OPEN (Vendor and dates have to be set before calling the operation), STARTED\u003c/li\u003e\u003cli\u003eSTARTED \u2013 available when the job has one of the following statuses: ACCEPTED, READY\u003c/li\u003e\u003cli\u003eREADY \u2013 available when the job has one of the following statuses: STARTED\u003c/li\u003e\u003cli\u003eCANCELLED \u2013 available when the job has one of the following statuses: OPEN, ACCEPTED, STARTED, OFFERS_SENT\u003c/li\u003e\u003cli\u003eOFFERS_SENT \u2013 not available as a target status for this operation\u003c/li\u003e\u003c/ul\u003e",
+    "name": "change_status_1"
+  },
+  {
+    "description": "Updates Business Days for a quote.",
+    "name": "update_business_days"
+  },
+  {
+    "description": "Changes quote status if possible (400 Bad Request is returned otherwise). The status has to be specified using one of the following keys: \u003cul\u003e\u003cli\u003ePENDING \u2013 available when the job has one of the following statuses: REQUESTED, REJECTED\u003c/li\u003e\u003cli\u003eSENT \u2013 available when the job has one of the following statuses: PENDING\u003c/li\u003e\u003cli\u003eAPPROVED \u2013 available when the job has one of the following statuses: REQUESTED, PENDING, SENT, APPROVED_BY_CLIENT\u003c/li\u003e\u003cli\u003eREJECTED \u2013 available when the job has one of the following statuses: REQUESTED, PENDING, SENT\u003c/li\u003e\u003c/ul\u003e",
+    "name": "change_status_3"
+  }
+]
+}

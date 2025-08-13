@@ -1,0 +1,132 @@
+{
+  "server": {
+    "url": "https://presentation.s.xtrf.eu/home-api"
+  },
+  "authentication": [
+  {
+    "schema_parameters": {
+      "in": "header"
+    },
+    "type": "apiKey",
+    "value": "API_KEY"
+  }
+],
+  "operations": [
+  {
+    "description": "Returns job details by jobId.",
+    "name": "get_job_details"
+  },
+  {
+    "description": "Updates dates of a given job.",
+    "name": "update_dates"
+  },
+  {
+    "description": "Returns list of input and output files of a job.",
+    "name": "get_job_files"
+  },
+  {
+    "description": "",
+    "name": "assign_file_to_job_output"
+  },
+  {
+    "description": "Returns file metadata.",
+    "name": "get_job_files_1"
+  },
+  {
+    "description": "Updates instructions for a job.",
+    "name": "update_instructions"
+  },
+  {
+    "description": "Changes job status if possible (400 Bad Request is returned otherwise). The status has to be specified using one of the following keys:\u003cul\u003e\u003cli\u003eOPEN \u2013 available when the job has one of the following statuses: ACCEPTED, CANCELED\u003c/li\u003e\u003cli\u003eACCEPTED \u2013 available when the job has one of the following statuses: OPEN (Vendor and dates have to be set before calling the operation), STARTED\u003c/li\u003e\u003cli\u003eSTARTED \u2013 available when the job has one of the following statuses: ACCEPTED, READY\u003c/li\u003e\u003cli\u003eREADY \u2013 available when the job has one of the following statuses: STARTED\u003c/li\u003e\u003cli\u003eCANCELLED \u2013 available when the job has one of the following statuses: OPEN, ACCEPTED, STARTED, OFFERS_SENT\u003c/li\u003e\u003cli\u003eOFFERS_SENT \u2013 not available as a target status for this operation\u003c/li\u003e\u003c/ul\u003e",
+    "name": "change_status"
+  },
+  {
+    "description": "Assigns vendor to a job in a project.",
+    "name": "assign_vendor"
+  },
+  {
+    "description": "Returns instructions of a given project.",
+    "name": "get_instructions"
+  },
+  {
+    "description": "Updates instructions of a given project.",
+    "name": "update_instructions_1"
+  },
+  {
+    "description": "Returns instructions of a given task.",
+    "name": "get_instructions_2"
+  },
+  {
+    "description": "",
+    "name": "get_by_external_id"
+  },
+  {
+    "description": "Returns details for a job.",
+    "name": "get_file_by_id_1"
+  },
+  {
+    "description": "Updates dates of a given job.",
+    "name": "change_dates"
+  },
+  {
+    "description": "",
+    "name": "add_external_file_link"
+  },
+  {
+    "description": "Adds files to the project as delivered in the job. The files have to be uploaded beforehand (see \"POST /jobs/{jobId}/files/upload\" operation). The following properties can be specified for each file:\u003cul\u003e\u003cli\u003ecategory (required, 400 Bad Request is returned otherwise)\u003c/li\u003e\u003cli\u003elanguageIds \u2013 when the file category depends on a list of languages\u003c/li\u003e\u003cli\u003elanguageCombinationIds \u2013 when the file category depends on a list of language combinations\u003c/li\u003e\u003c/ul\u003e",
+    "name": "add_files"
+  },
+  {
+    "description": "Shares selected files as Reference Files with a job in a project. The files and the job have to be part of the same project. The operation is finished successfully even if some of the selected files were already shared with the job. If a file was shared with the job as Work File, it will now be shared as Reference File (and not as Work File).",
+    "name": "share_as_reference_files"
+  },
+  {
+    "description": "Shares selected files as Work Files with a job in a project. The files and the job have to be part of the same project. The operation is finished successfully even if some of the selected files were already shared with the job. If a file was shared with the job as Reference File, it will now be shared as Work File (and not as Reference File).",
+    "name": "share_as_work_files"
+  },
+  {
+    "description": "Stops sharing selected files with a job in a project. The files and the job have to be part of the same project. The operation is finished successfully even if some of the selected files were not shared with the job.",
+    "name": "stop_sharing"
+  },
+  {
+    "description": "Updates instructions for a job. See also \"PUT /projects/{projectId}/vendorInstructions\" and \"PUT /quotes/{quoteId}/vendorInstructions\" for updating instructions for all jobs in a project or quote.",
+    "name": "update_instructions_4"
+  },
+  {
+    "description": "Changes job status if possible (400 Bad Request is returned otherwise). The status has to be specified using one of the following keys:\u003cul\u003e\u003cli\u003eOPEN \u2013 available when the job has one of the following statuses: ACCEPTED, CANCELED\u003c/li\u003e\u003cli\u003eACCEPTED \u2013 available when the job has one of the following statuses: OPEN (Vendor and dates have to be set before calling the operation), STARTED\u003c/li\u003e\u003cli\u003eSTARTED \u2013 available when the job has one of the following statuses: ACCEPTED, READY\u003c/li\u003e\u003cli\u003eREADY \u2013 available when the job has one of the following statuses: STARTED\u003c/li\u003e\u003cli\u003eCANCELLED \u2013 available when the job has one of the following statuses: OPEN, ACCEPTED, STARTED, OFFERS_SENT\u003c/li\u003e\u003cli\u003eOFFERS_SENT \u2013 not available as a target status for this operation\u003c/li\u003e\u003c/ul\u003e",
+    "name": "change_status_1"
+  },
+  {
+    "description": "Assigns vendor to a job in a project.",
+    "name": "assign_vendor_1"
+  },
+  {
+    "description": "Returns process id.",
+    "name": "add_job_to_process"
+  },
+  {
+    "description": "Returns if cat tool project is created or queued.",
+    "name": "get_c_a_t_tool_project_info"
+  },
+  {
+    "description": "",
+    "name": "add_external_file_links"
+  },
+  {
+    "description": "Returns list of jobs in a project.",
+    "name": "get_jobs"
+  },
+  {
+    "description": "Updates instructions for all vendors performing the jobs in a project. See also \"PUT /jobs/{jobId}/instructions\" for updating instructions for a specific job in a project or quote.",
+    "name": "update_vendor_instructions"
+  },
+  {
+    "description": "Returns list of jobs in a quote.",
+    "name": "get_jobs_1"
+  },
+  {
+    "description": "Updates instructions for all vendors performing the jobs in a quote. See also \"PUT /jobs/{jobId}/instructions\" for updating instructions for a specific job in a project or quote.",
+    "name": "update_vendor_instructions_1"
+  }
+]
+}

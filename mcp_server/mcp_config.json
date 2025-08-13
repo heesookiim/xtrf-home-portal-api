@@ -1,0 +1,1152 @@
+{
+  "server": {
+    "url": "https://presentation.s.xtrf.eu/home-api"
+  },
+  "authentication": [
+  {
+    "schema_parameters": {
+      "in": "header"
+    },
+    "type": "apiKey",
+    "value": "API_KEY"
+  }
+],
+  "operations": [
+  {
+    "description": "Lists all client invoices in all statuses (including not ready and drafts) that have been updated since a specific date.",
+    "name": "get_all"
+  },
+  {
+    "description": "Creates a new invoice from tasks. Tasks are grouped by client and currency, therefore multiple invoices can be created.If any of the tasks cannot be invoiced (ie. it is already invoiced, not invoiceable, not associated with a project) then an error is reported.",
+    "name": "create_1"
+  },
+  {
+    "description": "Generates client invoices\u0027 documents.",
+    "name": "download_documents"
+  },
+  {
+    "description": "Returns client invoices\u0027 internal identifiers.",
+    "name": "get_all_ids"
+  },
+  {
+    "description": "Sends reminders. Returns number of sent e-mails.",
+    "name": "send_reminders"
+  },
+  {
+    "description": "Removes a client invoice.",
+    "name": "delete_1"
+  },
+  {
+    "description": "Returns client invoice details.",
+    "name": "get_by_id"
+  },
+  {
+    "description": "Returns dates of a given client invoice.",
+    "name": "get_dates"
+  },
+  {
+    "description": "Generates client invoice document (PDF).",
+    "name": "get_document"
+  },
+  {
+    "description": "Duplicate client invoice.",
+    "name": "duplicate"
+  },
+  {
+    "description": "Duplicate client invoice as pro forma.",
+    "name": "duplicate_as_pro_forma"
+  },
+  {
+    "description": "Returns payment terms of a given client invoice.",
+    "name": "get_payment_terms"
+  },
+  {
+    "description": "Returns all payments for the client invoice.",
+    "name": "get_payments"
+  },
+  {
+    "description": "Adds a new payment to the client invoice. The invoice payment status (Not Paid, Partially Paid, Fully Paid) is automatically recalculated.",
+    "name": "create_payment"
+  },
+  {
+    "description": "Sends reminder.",
+    "name": "send_reminder"
+  },
+  {
+    "description": "Removes a customer payment.",
+    "name": "delete_2"
+  },
+  {
+    "description": "Lists all vendor invoices in all statuses (including not ready and drafts) that have been updated since a specific date.",
+    "name": "get_all_2"
+  },
+  {
+    "description": "Creates a new invoice from jobs. Jobs are grouped by provider and currency, therefore multiple invoices can be created.If any of the jobs cannot be invoiced (ie. it is already invoiced) then an error is reported.",
+    "name": "create_4"
+  },
+  {
+    "description": "Returns vendor invoices\u0027 internal identifiers.",
+    "name": "get_all_ids_3"
+  },
+  {
+    "description": "Removes a provider invoice.",
+    "name": "delete_6"
+  },
+  {
+    "description": "Returns provider invoice details.",
+    "name": "get_by_id_3"
+  },
+  {
+    "description": "Generates provider invoice document (PDF).",
+    "name": "get_document_1"
+  },
+  {
+    "description": "Returns all payments for the vendor invoice.",
+    "name": "get_payments_1"
+  },
+  {
+    "description": "Creates a new payment on the vendor account and assigns the payment to the invoice.",
+    "name": "create_payment_1"
+  },
+  {
+    "description": "Sends a provider invoice.",
+    "name": "send"
+  },
+  {
+    "description": "Changes invoice status to given status.",
+    "name": "set_status"
+  },
+  {
+    "description": "Removes a provider payment.",
+    "name": "delete_7"
+  },
+  {
+    "description": "Searches for data (ie. customer, task, etc) and returns it in a tabular form.",
+    "name": "browse_j_s_o_n"
+  },
+  {
+    "description": "Searches for data (ie. customer, task, etc) and returns it in a CSV form.",
+    "name": "browse_c_s_v"
+  },
+  {
+    "description": "Returns current view\u0027s detailed information, suitable for browser.",
+    "name": "get_current_view_details"
+  },
+  {
+    "description": "Returns view\u0027s detailed information, suitable for browser.",
+    "name": "get_view_details"
+  },
+  {
+    "description": "Selects given view as current and returns its detailed information, suitable for browser.",
+    "name": "select_view_and_get_its_details"
+  },
+  {
+    "description": "Returns views\u0027 brief.",
+    "name": "get_views_brief"
+  },
+  {
+    "description": "Creates view for given class.",
+    "name": "create"
+  },
+  {
+    "description": "Removes a view. No content is returned upon success (204).",
+    "name": "delete"
+  },
+  {
+    "description": "Returns all view\u0027s information (ie. name, columns, filters, etc).",
+    "name": "get"
+  },
+  {
+    "description": "Updates all view\u0027s information (ie. name, columns, filters, etc).",
+    "name": "update"
+  },
+  {
+    "description": "Returns columns defined in view.",
+    "name": "get_columns"
+  },
+  {
+    "description": "Updates columns in view.",
+    "name": "update_columns"
+  },
+  {
+    "description": "Deletes a single column from view.",
+    "name": "delete_column"
+  },
+  {
+    "description": "Returns column\u0027s specific settings. For example when column describes money amount we can decide whether it should display currency or not.",
+    "name": "get_column_settings"
+  },
+  {
+    "description": "Updates column\u0027s specific settings. For example when column describes money amount we can decide whether it should display currency or not.",
+    "name": "update_column_settings"
+  },
+  {
+    "description": "Returns view\u0027s filter.",
+    "name": "get_filter"
+  },
+  {
+    "description": "Updates view\u0027s filter.",
+    "name": "update_filter"
+  },
+  {
+    "description": "Updates view\u0027s filter property.",
+    "name": "update_filter_property"
+  },
+  {
+    "description": "Returns view\u0027s order settings.",
+    "name": "get_order"
+  },
+  {
+    "description": "Updates view\u0027s order settings.",
+    "name": "update_order"
+  },
+  {
+    "description": "Returns view\u0027s permissions.",
+    "name": "get_permissions"
+  },
+  {
+    "description": "Updates view\u0027s permissions.",
+    "name": "update_permissions"
+  },
+  {
+    "description": "Returns view\u0027s settings (ie. name).",
+    "name": "get_settings"
+  },
+  {
+    "description": "Updates view\u0027s settings.",
+    "name": "update_settings"
+  },
+  {
+    "description": "Returns view\u0027s local settings (for current user).",
+    "name": "get_local_settings"
+  },
+  {
+    "description": "Updates view\u0027s local settings (for current user).",
+    "name": "update_local_settings"
+  },
+  {
+    "description": "Returns list of simple clients representations",
+    "name": "get_all_names_with_ids"
+  },
+  {
+    "description": "Creates a new client. All available fields are presented in PUT request.\u003cp\u003e   Required fields:   \u003cul\u003e     \u003cli\u003ename\u003c/li\u003e     \u003cli\u003efullName\u003c/li\u003e     \u003cli\u003econtact -\u003e emails -\u003e primary\u003c/li\u003e   \u003c/ul\u003e \u003c/p\u003e",
+    "name": "create_3"
+  },
+  {
+    "description": "Returns clients\u0027 internal identifiers.",
+    "name": "get_all_ids_2"
+  },
+  {
+    "description": "Creates a new person. Required fields are presented in the example. Other fields (from PUT) may also be specified here.",
+    "name": "create_2"
+  },
+  {
+    "description": "Generates a single use sign-in token for the customer person found for given login or e-mail. Returns \u0027url\u0027 and \u0027token\u0027 which allows to sign-in to customer portal as this person. Token is valid for two minutes and can be used only once. To sign-in to customer portal you should post \u0027token\u0027 provided as the \u0027accessToken\u0027 form param to the \u0027url\u0027 using POST method.Detailed description is available in the Customer API \u003ca href=\"/api-doc/customer-api/authentication\"\u003eauthentication\u003c/a\u003e.",
+    "name": "generate_single_use_sign_in_token"
+  },
+  {
+    "description": "Returns persons\u0027 internal identifiers.",
+    "name": "get_all_ids_1"
+  },
+  {
+    "description": "Removes a person.",
+    "name": "delete_3"
+  },
+  {
+    "description": "Returns person details.",
+    "name": "get_by_id_1"
+  },
+  {
+    "description": "Only specified fields will be changed. One may not specify embeddable fields here - use separate API calls for updating them.",
+    "name": "update_1"
+  },
+  {
+    "description": "Returns contact of a given person.",
+    "name": "get_contact"
+  },
+  {
+    "description": "Updates contact of a given person. Sets that this person uses specific address and contact (not the one from customer).",
+    "name": "update_contact"
+  },
+  {
+    "description": "Returns custom fields of a given person.",
+    "name": "get_custom_fields"
+  },
+  {
+    "description": "Updates custom fields of a given person.",
+    "name": "update_custom_fields"
+  },
+  {
+    "description": "Removes a customer price list.",
+    "name": "delete_4"
+  },
+  {
+    "description": "Removes a client.",
+    "name": "delete_5"
+  },
+  {
+    "description": "Returns client details.",
+    "name": "get_by_id_2"
+  },
+  {
+    "description": "Only specified fields will be changed (id is required). One may not specify embeddable fields here - use separate API calls for updating them.",
+    "name": "update_2"
+  },
+  {
+    "description": "Returns address of a given client.",
+    "name": "get_address"
+  },
+  {
+    "description": "Updates address of a given client.",
+    "name": "update_address"
+  },
+  {
+    "description": "Returns categories of a given client.",
+    "name": "get_categories"
+  },
+  {
+    "description": "Updates categories of a given client.",
+    "name": "update_categories"
+  },
+  {
+    "description": "Returns contact of a given client.",
+    "name": "get_contact_1"
+  },
+  {
+    "description": "Updates contact of a given client.",
+    "name": "update_contact_1"
+  },
+  {
+    "description": "Returns correspondence address of a given client.",
+    "name": "get_correspondence_address"
+  },
+  {
+    "description": "Updates correspondence address of a given client.",
+    "name": "update_correspondence_address"
+  },
+  {
+    "description": "Returns custom fields of a given client.",
+    "name": "get_custom_fields_1"
+  },
+  {
+    "description": "Updates custom fields of a given client.",
+    "name": "update_custom_fields_1"
+  },
+  {
+    "description": "Returns custom field of a given client.",
+    "name": "get_custom_field"
+  },
+  {
+    "description": "Updates given custom field of a given client.",
+    "name": "update_custom_field"
+  },
+  {
+    "description": "Returns industries of a given client.",
+    "name": "get_industries"
+  },
+  {
+    "description": "Updates industries of a given client.",
+    "name": "update_industries"
+  },
+  {
+    "description": "Returns active dictionary entities for all types.",
+    "name": "get_active"
+  },
+  {
+    "description": "\u003cdiv\u003e   \u003cp\u003e     XTRF holds many user-defined dictionaries (ie. countries).     Each dictionary contains a set of values (ie. Poland or Germany).     A default value may be defined for a dictionary.   \u003c/p\u003e   \u003cp\u003e     Dictionary values are identified using internal identifier which is constant and unique among other values from the same dictionary.     Please note that name used in dictionary values is presented in the locale of the current identity.     The same dictionary value can have different names, ie. \"Poland\" for one user, \"Polska\" for another one.   \u003c/p\u003e   \u003cp\u003e     Possible dictionary types with short explanation:     \u003cul\u003e       \u003cli\u003ecalculationUnit - predefined values of how to calculate the volume of work into the price\u003c/li\u003e       \u003cli\u003ecategory - labels to organize data on the platform\u003c/li\u003e       \u003cli\u003ecountry - list of countries used on the platform\u003c/li\u003e       \u003cli\u003ecurrency - currencies used in financial operations in the system\u003c/li\u003e       \u003cli\u003eindustry - industry sectors which clients specialize in\u003c/li\u003e       \u003cli\u003ejobType - services offered by a company used in customized workflows\u003c/li\u003e       \u003cli\u003elanguage - list of languages and its values used on the platform\u003c/li\u003e       \u003cli\u003eleadSource - lead/recruitment places where new clients and vendors may be found\u003c/li\u003e       \u003cli\u003epersonDepartment - departments in which contact person may be assigned to\u003c/li\u003e       \u003cli\u003epersonPosition - positions in which user may be associated with\u003c/li\u003e       \u003cli\u003eprovince - states and provinces used in various documents on the platform\u003c/li\u003e       \u003cli\u003especialization - list of specific qualifications required to perform a specific job in the task, for ex. medical, military\u003c/li\u003e     \u003c/ul\u003e   \u003c/p\u003e \u003c/div\u003e",
+    "name": "get_all_1"
+  },
+  {
+    "description": "Returns currency exchange rates.",
+    "name": "get_by_iso_code"
+  },
+  {
+    "description": "Adding currency exchange rates via API",
+    "name": "create_exchange_rate"
+  },
+  {
+    "description": "Returns active values from a given dictionary.",
+    "name": "get_active_by_type"
+  },
+  {
+    "description": "Returns all values (both active and not active) from a given dictionary.",
+    "name": "get_all_by_type"
+  },
+  {
+    "description": "Returns specific value from a given dictionary.",
+    "name": "get_by_type_and_id"
+  },
+  {
+    "description": "When a file is required by an operation (ie. task creation) it must be uploaded previously to the API. Uploading a file will result in a file token, which can be used to reference this file in other API calls.  Each file must be uploaded separately.  Keep in mind that file token has limited validity (ie. 10 minutes).  Therefore files must be uploaded just before issuing API call which reference them.",
+    "name": "upload_file"
+  },
+  {
+    "description": "Returns job details by jobId.",
+    "name": "get_job_details"
+  },
+  {
+    "description": "Updates dates of a given job.",
+    "name": "update_dates"
+  },
+  {
+    "description": "Returns list of input and output files of a job.",
+    "name": "get_job_files"
+  },
+  {
+    "description": "",
+    "name": "assign_file_to_job_output"
+  },
+  {
+    "description": "Returns file metadata.",
+    "name": "get_job_files_1"
+  },
+  {
+    "description": "Updates instructions for a job.",
+    "name": "update_instructions"
+  },
+  {
+    "description": "Changes job status if possible (400 Bad Request is returned otherwise). The status has to be specified using one of the following keys:\u003cul\u003e\u003cli\u003eOPEN \u2013 available when the job has one of the following statuses: ACCEPTED, CANCELED\u003c/li\u003e\u003cli\u003eACCEPTED \u2013 available when the job has one of the following statuses: OPEN (Vendor and dates have to be set before calling the operation), STARTED\u003c/li\u003e\u003cli\u003eSTARTED \u2013 available when the job has one of the following statuses: ACCEPTED, READY\u003c/li\u003e\u003cli\u003eREADY \u2013 available when the job has one of the following statuses: STARTED\u003c/li\u003e\u003cli\u003eCANCELLED \u2013 available when the job has one of the following statuses: OPEN, ACCEPTED, STARTED, OFFERS_SENT\u003c/li\u003e\u003cli\u003eOFFERS_SENT \u2013 not available as a target status for this operation\u003c/li\u003e\u003c/ul\u003e",
+    "name": "change_status"
+  },
+  {
+    "description": "Assigns vendor to a job in a project.",
+    "name": "assign_vendor"
+  },
+  {
+    "description": "Returns license content.",
+    "name": "get_license"
+  },
+  {
+    "description": "Refreshes license content. This method returns OK immediately and license is refreshed asynchronously. It takes a while (usually a few seconds) for the license to be actually refreshed.",
+    "name": "refresh"
+  },
+  {
+    "description": "Runs a specified macro on a specified list of items (\"list\" variable in the macro code). The list of items can be empty if the macro doesn\u0027t use it. Additional custom parameters can be provided to the macro when necessary (\"params\" variable in the macro code).   \u003cBR\u003eNote: Macros that support parameters can be also run from GUI (Views in Home Portal),so they should also handle the empty parameters map (e.g. by defining default values when parameters are not provided).",
+    "name": "run"
+  },
+  {
+    "description": "Creates a new Classic Project. If the specified service ID refers to Smart Project, 400 Bad Request is returned instead.",
+    "name": "create_5"
+  },
+  {
+    "description": "Downloads a file.",
+    "name": "get_file_by_id"
+  },
+  {
+    "description": "Returns projects\u0027 internal identifiers.",
+    "name": "get_all_ids_6"
+  },
+  {
+    "description": "Removes a project.",
+    "name": "delete_12"
+  },
+  {
+    "description": "Returns project details. If the specified project ID refers to Smart Project, 400 Bad Request is returned instead.",
+    "name": "get_by_id_7"
+  },
+  {
+    "description": "Returns contacts of a given project.",
+    "name": "get_contacts"
+  },
+  {
+    "description": "Updates contacts of a given project.",
+    "name": "update_contacts"
+  },
+  {
+    "description": "Returns custom fields of a given project.",
+    "name": "get_custom_fields_5"
+  },
+  {
+    "description": "Updates custom fields of a given project.",
+    "name": "update_custom_fields_3"
+  },
+  {
+    "description": "Returns dates of a given project.",
+    "name": "get_dates_1"
+  },
+  {
+    "description": "Updates dates of a given project.",
+    "name": "update_dates_1"
+  },
+  {
+    "description": "Returns finance of a given project.",
+    "name": "get_finance"
+  },
+  {
+    "description": "Adds a payable to a project.",
+    "name": "create_payable"
+  },
+  {
+    "description": "Deletes a payable.",
+    "name": "delete_payable"
+  },
+  {
+    "description": "Updates a payable.",
+    "name": "update_payable"
+  },
+  {
+    "description": "Adds a receivable to a project.",
+    "name": "create_receivable"
+  },
+  {
+    "description": "Deletes a receivable.",
+    "name": "delete_receivable"
+  },
+  {
+    "description": "Updates a receivable.",
+    "name": "update_receivable"
+  },
+  {
+    "description": "Returns instructions of a given project.",
+    "name": "get_instructions"
+  },
+  {
+    "description": "Updates instructions of a given project.",
+    "name": "update_instructions_1"
+  },
+  {
+    "description": "Creates a new language combination for a given project without creating a task.",
+    "name": "create_language_combination"
+  },
+  {
+    "description": "Creates a new task for a given project.\u003cp\u003e   Required fields:   \u003cul\u003e     \u003cli\u003elanguageCombination\u003c/li\u003e     \u003cli\u003especializationId\u003c/li\u003e     \u003cli\u003eworkflowId\u003c/li\u003e   \u003c/ul\u003e \u003c/p\u003e",
+    "name": "create_task"
+  },
+  {
+    "description": "Returns providers\u0027 internal identifiers.",
+    "name": "get_all_ids_5"
+  },
+  {
+    "description": "Returns persons\u0027 internal identifiers.",
+    "name": "get_all_ids_4"
+  },
+  {
+    "description": "Removes a person.",
+    "name": "delete_8"
+  },
+  {
+    "description": "Returns person details.",
+    "name": "get_by_id_4"
+  },
+  {
+    "description": "Returns contact of a given person.",
+    "name": "get_contact_2"
+  },
+  {
+    "description": "Returns custom fields of a given person.",
+    "name": "get_custom_fields_2"
+  },
+  {
+    "description": "Sends invitation to Vendor Portal.",
+    "name": "send_invitations"
+  },
+  {
+    "description": "Removes a provider price list.",
+    "name": "delete_9"
+  },
+  {
+    "description": "Removes a provider.",
+    "name": "delete_10"
+  },
+  {
+    "description": "Returns provider details.",
+    "name": "get_by_id_5"
+  },
+  {
+    "description": "Returns address of a given provider.",
+    "name": "get_address_1"
+  },
+  {
+    "description": "Returns competencies of a given provider.",
+    "name": "get_competencies"
+  },
+  {
+    "description": "Returns contact of a given provider.",
+    "name": "get_contact_3"
+  },
+  {
+    "description": "Returns correspondence address of a given provider.",
+    "name": "get_correspondence_address_1"
+  },
+  {
+    "description": "Returns custom fields of a given provider.",
+    "name": "get_custom_fields_3"
+  },
+  {
+    "description": "Sends invitations to Vendor Portal.",
+    "name": "send_invitations_1"
+  },
+  {
+    "description": "Returns quotes\u0027 internal identifiers.",
+    "name": "get_all_ids_7"
+  },
+  {
+    "description": "Removes a quote.",
+    "name": "delete_13"
+  },
+  {
+    "description": "Returns quote details. If the specified quote ID refers to Smart Quote, 400 Bad Request is returned instead.",
+    "name": "get_by_id_8"
+  },
+  {
+    "description": "Sends a quote for customer confirmation. Quote status is changed to SENT and a document is sent to the customer.",
+    "name": "send_1"
+  },
+  {
+    "description": "Returns custom fields of a given quote.",
+    "name": "get_custom_fields_6"
+  },
+  {
+    "description": "Updates custom fields of a given quote.",
+    "name": "update_custom_fields_4"
+  },
+  {
+    "description": "Returns dates of a given quote.",
+    "name": "get_dates_2"
+  },
+  {
+    "description": "Returns finance of a given quote.",
+    "name": "get_finance_1"
+  },
+  {
+    "description": "Adds a payable.",
+    "name": "create_payable_1"
+  },
+  {
+    "description": "Deletes a payable.",
+    "name": "delete_payable_1"
+  },
+  {
+    "description": "Updates a payable.",
+    "name": "update_payable_1"
+  },
+  {
+    "description": "Adds a receivable.",
+    "name": "create_receivable_1"
+  },
+  {
+    "description": "Deletes a receivable.",
+    "name": "delete_receivable_1"
+  },
+  {
+    "description": "Updates a receivable.",
+    "name": "update_receivable_1"
+  },
+  {
+    "description": "Returns instructions of a given quote.",
+    "name": "get_instructions_1"
+  },
+  {
+    "description": "Updates instructions of a given quote.",
+    "name": "update_instructions_2"
+  },
+  {
+    "description": "Creates a new language combination for a given quote without creating a task.",
+    "name": "create_language_combination_1"
+  },
+  {
+    "description": "Starts a quote.",
+    "name": "start"
+  },
+  {
+    "description": "Creates a new task for a given quote. Required fields are presented in the example.",
+    "name": "create_task_1"
+  },
+  {
+    "description": "Exports reports definition to XML.",
+    "name": "export_to_x_m_l"
+  },
+  {
+    "description": "Imports a report definition from an XML using a file token. To obtain the token, you first need to upload a temporary XML file, as specified in the Files section. Note that the name of the imported report must be unique.",
+    "name": "import_from_x_m_l"
+  },
+  {
+    "description": "Removes a report.",
+    "name": "delete_11"
+  },
+  {
+    "description": "Duplicates a report.",
+    "name": "duplicate_1"
+  },
+  {
+    "description": "Marks report as preferred or not.",
+    "name": "set_preferred"
+  },
+  {
+    "description": "Generates CSV content for a report.",
+    "name": "generate_c_s_v"
+  },
+  {
+    "description": "Generates printer friendly content for a report.",
+    "name": "generate_printer_friendly"
+  },
+  {
+    "description": "Returns active workflows list",
+    "name": "get_all_active"
+  },
+  {
+    "description": "Returns workflows list. Both active and not active ones.",
+    "name": "get_all_3"
+  },
+  {
+    "description": "Returns all subscriptions. Subscriptions are automatically removed if they do not work (ie. if 404 status is returned). To improve notification reliability one can use this method to check if subscription is still active and re-subscribe if necessary.",
+    "name": "get_all_4"
+  },
+  {
+    "description": "Subscribe to event. Returns subscription Id.",
+    "name": "subscribe"
+  },
+  {
+    "description": "This method can be used to determine if hooks are supported.",
+    "name": "are_hooks_supported"
+  },
+  {
+    "description": "Unsubscribe from job status changed event",
+    "name": "unsubscribe"
+  },
+  {
+    "description": "Removes a task.",
+    "name": "delete_14"
+  },
+  {
+    "description": "Updates Client Task PO Number of a given task.",
+    "name": "update_client_task_p_o_number"
+  },
+  {
+    "description": "Returns contacts of a given task.",
+    "name": "get_contacts_1"
+  },
+  {
+    "description": "Updates contacts of a given task.",
+    "name": "update_contacts_1"
+  },
+  {
+    "description": "Returns custom fields of a given task.",
+    "name": "get_custom_fields_7"
+  },
+  {
+    "description": "Updates custom fields of a given task.",
+    "name": "update_custom_fields_5"
+  },
+  {
+    "description": "Returns dates of a given task.",
+    "name": "get_dates_3"
+  },
+  {
+    "description": "Updates dates of a given task.",
+    "name": "update_dates_2"
+  },
+  {
+    "description": "Returns several lists of files for a given task: input files divided by type, output files, bundles, files per job, preview files.",
+    "name": "get_task_files"
+  },
+  {
+    "description": "Adds files to a given task.",
+    "name": "add_file"
+  },
+  {
+    "description": "Returns instructions of a given task.",
+    "name": "get_instructions_2"
+  },
+  {
+    "description": "Updates instructions of a given task.",
+    "name": "update_instructions_3"
+  },
+  {
+    "description": "Updates name of a given task.",
+    "name": "update_name"
+  },
+  {
+    "description": "Returns progress of a given task. Progress contains information about task\u0027s status (ie. opened or ready) and current phase (ie. translation). Workflow phase is defined as the first one which contains not ready jobs (ie. opened or started). When no such job exists then workflow phase is not included.",
+    "name": "get_progress"
+  },
+  {
+    "description": "Starts a task.",
+    "name": "start_1"
+  },
+  {
+    "description": "Returns list of simple users representations",
+    "name": "get_all_names_with_ids_1"
+  },
+  {
+    "description": "Returns currently signed in user details.",
+    "name": "get_me"
+  },
+  {
+    "description": "Returns time zone preferred by user currently signed in.",
+    "name": "get_time_zone"
+  },
+  {
+    "description": "Returns user details.",
+    "name": "get_by_id_6"
+  },
+  {
+    "description": "Updates an existing user.",
+    "name": "update_3"
+  },
+  {
+    "description": "Returns custom fields of a given user.",
+    "name": "get_custom_fields_4"
+  },
+  {
+    "description": "Updates custom fields of a given user.",
+    "name": "update_custom_fields_2"
+  },
+  {
+    "description": "Returns custom field of a given user.",
+    "name": "get_custom_field_1"
+  },
+  {
+    "description": "Updates given custom field of a given user.",
+    "name": "update_custom_field_1"
+  },
+  {
+    "description": "Sets user\u0027s password to a new value.",
+    "name": "change_password"
+  },
+  {
+    "description": "",
+    "name": "get_by_external_id"
+  },
+  {
+    "description": "Returns details for a job.",
+    "name": "get_file_by_id_1"
+  },
+  {
+    "description": "Updates dates of a given job.",
+    "name": "change_dates"
+  },
+  {
+    "description": "",
+    "name": "add_external_file_link"
+  },
+  {
+    "description": "Returns list of files delivered in the job.",
+    "name": "get_delivered_files"
+  },
+  {
+    "description": "Adds files to the project as delivered in the job. The files have to be uploaded beforehand (see \"POST /jobs/{jobId}/files/upload\" operation). The following properties can be specified for each file:\u003cul\u003e\u003cli\u003ecategory (required, 400 Bad Request is returned otherwise)\u003c/li\u003e\u003cli\u003elanguageIds \u2013 when the file category depends on a list of languages\u003c/li\u003e\u003cli\u003elanguageCombinationIds \u2013 when the file category depends on a list of language combinations\u003c/li\u003e\u003c/ul\u003e",
+    "name": "add_files"
+  },
+  {
+    "description": "Adds file link to the project as a link delivered in the job. The following properties can be specified for each file link:\u003cul\u003e\u003cli\u003eurl (required, 400 Bad Request is returned otherwise)\u003c/li\u003e\u003cli\u003ecategory (required, 400 Bad Request is returned otherwise)\u003c/li\u003e\u003cli\u003elanguageIds \u2013 when the file category depends on a list of languages\u003c/li\u003e\u003cli\u003elanguageCombinationIds \u2013 when the file category depends on a list of language combinations\u003c/li\u003e\u003c/ul\u003e",
+    "name": "add_file_links"
+  },
+  {
+    "description": "Uploads file to the project as a file delivered in the job. Only one file can be uploaded at once. When the upload is finished the file has to be added by specifying its category and languages (see \"PUT /jobs/{jobId}/files/add\" operation).",
+    "name": "upload_file_1"
+  },
+  {
+    "description": "Returns list of files shared with the job as Reference Files.",
+    "name": "get_shared_reference_files"
+  },
+  {
+    "description": "Shares selected files as Reference Files with a job in a project. The files and the job have to be part of the same project. The operation is finished successfully even if some of the selected files were already shared with the job. If a file was shared with the job as Work File, it will now be shared as Reference File (and not as Work File).",
+    "name": "share_as_reference_files"
+  },
+  {
+    "description": "Returns list of files shared with the job as Work Files.",
+    "name": "get_shared_work_files"
+  },
+  {
+    "description": "Shares selected files as Work Files with a job in a project. The files and the job have to be part of the same project. The operation is finished successfully even if some of the selected files were already shared with the job. If a file was shared with the job as Reference File, it will now be shared as Work File (and not as Reference File).",
+    "name": "share_as_work_files"
+  },
+  {
+    "description": "Stops sharing selected files with a job in a project. The files and the job have to be part of the same project. The operation is finished successfully even if some of the selected files were not shared with the job.",
+    "name": "stop_sharing"
+  },
+  {
+    "description": "Updates instructions for a job. See also \"PUT /projects/{projectId}/vendorInstructions\" and \"PUT /quotes/{quoteId}/vendorInstructions\" for updating instructions for all jobs in a project or quote.",
+    "name": "update_instructions_4"
+  },
+  {
+    "description": "Changes job status if possible (400 Bad Request is returned otherwise). The status has to be specified using one of the following keys:\u003cul\u003e\u003cli\u003eOPEN \u2013 available when the job has one of the following statuses: ACCEPTED, CANCELED\u003c/li\u003e\u003cli\u003eACCEPTED \u2013 available when the job has one of the following statuses: OPEN (Vendor and dates have to be set before calling the operation), STARTED\u003c/li\u003e\u003cli\u003eSTARTED \u2013 available when the job has one of the following statuses: ACCEPTED, READY\u003c/li\u003e\u003cli\u003eREADY \u2013 available when the job has one of the following statuses: STARTED\u003c/li\u003e\u003cli\u003eCANCELLED \u2013 available when the job has one of the following statuses: OPEN, ACCEPTED, STARTED, OFFERS_SENT\u003c/li\u003e\u003cli\u003eOFFERS_SENT \u2013 not available as a target status for this operation\u003c/li\u003e\u003c/ul\u003e",
+    "name": "change_status_1"
+  },
+  {
+    "description": "Assigns vendor to a job in a project.",
+    "name": "assign_vendor_1"
+  },
+  {
+    "description": "Creates a new Smart Project. If the specified service ID refers to Classic Project, 400 Bad Request is returned instead.",
+    "name": "create_6"
+  },
+  {
+    "description": "Prepares a ZIP archive that contains the specified files.",
+    "name": "archive"
+  },
+  {
+    "description": "Returns details of a file.",
+    "name": "get_file_by_id_2"
+  },
+  {
+    "description": "Downloads a file content.",
+    "name": "get_file_content_by_id"
+  },
+  {
+    "description": "Returns project details.",
+    "name": "get_by_external_id_1"
+  },
+  {
+    "description": "Returns project details. If the specified project ID refers to Classic Project, 400 Bad Request is returned instead.",
+    "name": "get_by_id_9"
+  },
+  {
+    "description": "Returns process id.",
+    "name": "add_job_to_process"
+  },
+  {
+    "description": "Returns if cat tool project is created or queued.",
+    "name": "get_c_a_t_tool_project_info"
+  },
+  {
+    "description": "Returns Client Contacts information for a project",
+    "name": "get_contacts_2"
+  },
+  {
+    "description": "Updates Client Contacts for a project.",
+    "name": "update_contacts_2"
+  },
+  {
+    "description": "Updates Client Deadline for a project.",
+    "name": "update_client_deadline"
+  },
+  {
+    "description": "Updates Client Notes for a project.",
+    "name": "update_client_notes"
+  },
+  {
+    "description": "Updates Client Reference Number for a project.",
+    "name": "update_client_reference_number"
+  },
+  {
+    "description": "Returns a list of custom field keys and values for a project.",
+    "name": "get_custom_fields_8"
+  },
+  {
+    "description": "Updates a custom field with a specified key in a project",
+    "name": "update_custom_field_2"
+  },
+  {
+    "description": "Returns list of files in a project. Only files added to the project (i.e. files that have assigned category and languages) are listed.",
+    "name": "get_files"
+  },
+  {
+    "description": "Adds files to the project as added by PM. The files have to be uploaded beforehand (see \"POST /v2/projects/{projectId}/files/upload\" operation). The following properties can be specified for each file:\u003cul\u003e\u003cli\u003ecategory (required, 400 Bad Request is returned otherwise)\u003c/li\u003e\u003cli\u003elanguageIds \u2013 when the file category depends on a list of languages\u003c/li\u003e\u003cli\u003elanguageCombinationIds \u2013 when the file category depends on a list of language combinations\u003c/li\u003e\u003c/ul\u003e",
+    "name": "add_files_1"
+  },
+  {
+    "description": "",
+    "name": "add_external_file_links"
+  },
+  {
+    "description": "Adds file links to the project as added by PM. The following properties can be specified for each file link:\u003cul\u003e\u003cli\u003eurl (required, 400 Bad Request is returned otherwise)\u003c/li\u003e\u003cli\u003ecategory (required, 400 Bad Request is returned otherwise)\u003c/li\u003e\u003cli\u003elanguageIds \u2013 when the file category depends on a list of languages\u003c/li\u003e\u003cli\u003elanguageCombinationIds \u2013 when the file category depends on a list of language combinations\u003c/li\u003e\u003c/ul\u003e",
+    "name": "add_file_links_1"
+  },
+  {
+    "description": "Returns list of files in a project, that are ready to be delivered to client. A file is considered deliverable to client when all of the following criteria are met:\u003cul\u003e\u003cli\u003ethe file was added to a job in the last step in the process\u003c/li\u003e\u003cli\u003ethe file is marked as verified (if it was added in a verification step and the file is verifiable, according to its category)\u003c/li\u003e\u003cli\u003ethe job is finished (has Ready status)\u003c/li\u003e\u003c/ul\u003e",
+    "name": "get_deliverable_files"
+  },
+  {
+    "description": "Uploads file to the project as a file uploaded by PM. Only one file can be uploaded at once. When the upload is finished the file has to be added by specifying its category and languages (see \"PUT /v2/projects/{projectId}/files/add\" operation",
+    "name": "upload_file_2"
+  },
+  {
+    "description": "Returns finance information for a project.",
+    "name": "get_finance_2"
+  },
+  {
+    "description": "Adds a payable to a project.",
+    "name": "create_payable_2"
+  },
+  {
+    "description": "Deletes a payable.",
+    "name": "delete_payable_2"
+  },
+  {
+    "description": "Updates a payable.",
+    "name": "update_payable_2"
+  },
+  {
+    "description": "Adds a receivable to a project.",
+    "name": "create_receivable_2"
+  },
+  {
+    "description": "Deletes a receivable.",
+    "name": "delete_receivable_2"
+  },
+  {
+    "description": "Updates a receivable.",
+    "name": "update_receivable_2"
+  },
+  {
+    "description": "Updates Internal Notes for a project.",
+    "name": "update_internal_notes"
+  },
+  {
+    "description": "Returns list of jobs in a project.",
+    "name": "get_jobs"
+  },
+  {
+    "description": "Updates Order Date for a project.",
+    "name": "update_ordered_on"
+  },
+  {
+    "description": "Returns process id.",
+    "name": "get_process_id"
+  },
+  {
+    "description": "Updates source language for a project.",
+    "name": "update_source_language"
+  },
+  {
+    "description": "Updates specialization for a project.",
+    "name": "update_specialization"
+  },
+  {
+    "description": "Changes project status if possible (400 Bad Request is returned otherwise). The status has to be specified using one of the following keys: \u003cul\u003e\u003cli\u003eCANCELLED \u2013 available when the job has one of the following statuses: OPEN, STARTED\u003c/li\u003e\u003c/ul\u003e",
+    "name": "change_status_2"
+  },
+  {
+    "description": "Updates target languages for a project.",
+    "name": "update_target_languages"
+  },
+  {
+    "description": "Updates instructions for all vendors performing the jobs in a project. See also \"PUT /jobs/{jobId}/instructions\" for updating instructions for a specific job in a project or quote.",
+    "name": "update_vendor_instructions"
+  },
+  {
+    "description": "Updates volume for a project.",
+    "name": "update_volume"
+  },
+  {
+    "description": "Creates a new Smart Quote. If the specified service ID refers to Classic Quote, 400 Bad Request is returned instead.",
+    "name": "create_7"
+  },
+  {
+    "description": "Prepares a ZIP archive that contains the specified files.",
+    "name": "archive_1"
+  },
+  {
+    "description": "Returns details of a file.",
+    "name": "get_file_by_id_3"
+  },
+  {
+    "description": "Downloads a file content.",
+    "name": "get_file_content_by_id_1"
+  },
+  {
+    "description": "Returns quote details. If the specified quote ID refers to Classic Quote, 400 Bad Request is returned instead.",
+    "name": "get_by_id_10"
+  },
+  {
+    "description": "Updates Business Days for a quote.",
+    "name": "update_business_days"
+  },
+  {
+    "description": "Returns Client Contacts information for a quote.",
+    "name": "get_contacts_3"
+  },
+  {
+    "description": "Updates Client Contacts for a quote.",
+    "name": "update_contacts_3"
+  },
+  {
+    "description": "Updates Client Notes for a quote.",
+    "name": "update_client_notes_1"
+  },
+  {
+    "description": "Updates Client Reference Number for a quote.",
+    "name": "update_client_reference_number_1"
+  },
+  {
+    "description": "Returns a list of custom field keys and values for a project.",
+    "name": "get_custom_fields_9"
+  },
+  {
+    "description": "Updates a custom field with a specified key in a quote.",
+    "name": "update_custom_field_3"
+  },
+  {
+    "description": "Updates Expected Delivery Date for a quote.",
+    "name": "update_expected_delivery_date"
+  },
+  {
+    "description": "Returns list of files in a quote. Only files added to the quote (i.e. files that have assigned category and languages) are listed.",
+    "name": "get_files_1"
+  },
+  {
+    "description": "Adds files to the quote as added by PM. The files have to be uploaded beforehand (see \"POST v2/quotes/{quoteId}/files/upload\" operation). The following properties can be specified for each file:\u003cul\u003e\u003cli\u003ecategory (required, 400 Bad Request is returned otherwise)\u003c/li\u003e\u003cli\u003elanguageIds \u2013 when the file category depends on a list of languages\u003c/li\u003e\u003cli\u003elanguageCombinationIds \u2013 when the file category depends on a list of language combinations\u003c/li\u003e\u003c/ul\u003e",
+    "name": "add_files_2"
+  },
+  {
+    "description": "Uploads file to the quote as a file uploaded by PM. Only one file can be uploaded at once. When the upload is finished the file has to be added by specifying its category and languages (see \"PUT /v2/quotes/{quoteId}/files/add\" operation).",
+    "name": "upload_file_3"
+  },
+  {
+    "description": "Returns finance information for a quote.",
+    "name": "get_finance_3"
+  },
+  {
+    "description": "Adds a payable to a quote.",
+    "name": "create_payable_3"
+  },
+  {
+    "description": "Deletes a payable.",
+    "name": "delete_payable_3"
+  },
+  {
+    "description": "Updates a payable.",
+    "name": "update_payable_3"
+  },
+  {
+    "description": "Adds a receivable to a quote.",
+    "name": "create_receivable_3"
+  },
+  {
+    "description": "Deletes a receivable.",
+    "name": "delete_receivable_3"
+  },
+  {
+    "description": "Updates a receivable.",
+    "name": "update_receivable_3"
+  },
+  {
+    "description": "Updates Internal Notes for a quote.",
+    "name": "update_internal_notes_1"
+  },
+  {
+    "description": "Returns list of jobs in a quote.",
+    "name": "get_jobs_1"
+  },
+  {
+    "description": "Updates Quote Expiry Date for a quote.",
+    "name": "update_quote_expiry"
+  },
+  {
+    "description": "Updates source language for a quote.",
+    "name": "update_source_language_1"
+  },
+  {
+    "description": "Updates specialization for a quote.",
+    "name": "update_specialization_1"
+  },
+  {
+    "description": "Changes quote status if possible (400 Bad Request is returned otherwise). The status has to be specified using one of the following keys: \u003cul\u003e\u003cli\u003ePENDING \u2013 available when the job has one of the following statuses: REQUESTED, REJECTED\u003c/li\u003e\u003cli\u003eSENT \u2013 available when the job has one of the following statuses: PENDING\u003c/li\u003e\u003cli\u003eAPPROVED \u2013 available when the job has one of the following statuses: REQUESTED, PENDING, SENT, APPROVED_BY_CLIENT\u003c/li\u003e\u003cli\u003eREJECTED \u2013 available when the job has one of the following statuses: REQUESTED, PENDING, SENT\u003c/li\u003e\u003c/ul\u003e",
+    "name": "change_status_3"
+  },
+  {
+    "description": "Updates target languages for a quote.",
+    "name": "update_target_languages_1"
+  },
+  {
+    "description": "Updates instructions for all vendors performing the jobs in a quote. See also \"PUT /jobs/{jobId}/instructions\" for updating instructions for a specific job in a project or quote.",
+    "name": "update_vendor_instructions_1"
+  },
+  {
+    "description": "Updates volume for a quote.",
+    "name": "update_volume_1"
+  }
+]
+}

@@ -1,0 +1,24 @@
+{
+  "server": {
+    "url": "https://presentation.s.xtrf.eu/home-api"
+  },
+  "authentication": [
+  {
+    "schema_parameters": {
+      "in": "header"
+    },
+    "type": "apiKey",
+    "value": "API_KEY"
+  }
+],
+  "operations": [
+  {
+    "description": "Returns currency exchange rates.",
+    "name": "get_by_iso_code"
+  },
+  {
+    "description": "Adding currency exchange rates via API",
+    "name": "create_exchange_rate"
+  }
+]
+}

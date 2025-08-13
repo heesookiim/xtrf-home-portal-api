@@ -1,0 +1,36 @@
+{
+  "server": {
+    "url": "https://presentation.s.xtrf.eu/home-api"
+  },
+  "authentication": [
+  {
+    "schema_parameters": {
+      "in": "header"
+    },
+    "type": "apiKey",
+    "value": "API_KEY"
+  }
+],
+  "operations": [
+  {
+    "description": "Sends a quote for customer confirmation. Quote status is changed to SENT and a document is sent to the customer.",
+    "name": "send_1"
+  },
+  {
+    "description": "Returns custom fields of a given quote.",
+    "name": "get_custom_fields_6"
+  },
+  {
+    "description": "Returns instructions of a given quote.",
+    "name": "get_instructions_1"
+  },
+  {
+    "description": "Updates instructions of a given quote.",
+    "name": "update_instructions_2"
+  },
+  {
+    "description": "Updates instructions for all vendors performing the jobs in a quote. See also \"PUT /jobs/{jobId}/instructions\" for updating instructions for a specific job in a project or quote.",
+    "name": "update_vendor_instructions_1"
+  }
+]
+}

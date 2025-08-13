@@ -1,0 +1,68 @@
+{
+  "server": {
+    "url": "https://presentation.s.xtrf.eu/home-api"
+  },
+  "authentication": [
+  {
+    "schema_parameters": {
+      "in": "header"
+    },
+    "type": "apiKey",
+    "value": "API_KEY"
+  }
+],
+  "operations": [
+  {
+    "description": "Returns list of input and output files of a job.",
+    "name": "get_job_files"
+  },
+  {
+    "description": "Adds files to a given task.",
+    "name": "add_file"
+  },
+  {
+    "description": "Returns list of files delivered in the job.",
+    "name": "get_delivered_files"
+  },
+  {
+    "description": "Adds files to the project as delivered in the job. The files have to be uploaded beforehand (see \"POST /jobs/{jobId}/files/upload\" operation). The following properties can be specified for each file:\u003cul\u003e\u003cli\u003ecategory (required, 400 Bad Request is returned otherwise)\u003c/li\u003e\u003cli\u003elanguageIds \u2013 when the file category depends on a list of languages\u003c/li\u003e\u003cli\u003elanguageCombinationIds \u2013 when the file category depends on a list of language combinations\u003c/li\u003e\u003c/ul\u003e",
+    "name": "add_files"
+  },
+  {
+    "description": "Adds file link to the project as a link delivered in the job. The following properties can be specified for each file link:\u003cul\u003e\u003cli\u003eurl (required, 400 Bad Request is returned otherwise)\u003c/li\u003e\u003cli\u003ecategory (required, 400 Bad Request is returned otherwise)\u003c/li\u003e\u003cli\u003elanguageIds \u2013 when the file category depends on a list of languages\u003c/li\u003e\u003cli\u003elanguageCombinationIds \u2013 when the file category depends on a list of language combinations\u003c/li\u003e\u003c/ul\u003e",
+    "name": "add_file_links"
+  },
+  {
+    "description": "Uploads file to the project as a file delivered in the job. Only one file can be uploaded at once. When the upload is finished the file has to be added by specifying its category and languages (see \"PUT /jobs/{jobId}/files/add\" operation).",
+    "name": "upload_file_1"
+  },
+  {
+    "description": "Returns list of files shared with the job as Reference Files.",
+    "name": "get_shared_reference_files"
+  },
+  {
+    "description": "Shares selected files as Reference Files with a job in a project. The files and the job have to be part of the same project. The operation is finished successfully even if some of the selected files were already shared with the job. If a file was shared with the job as Work File, it will now be shared as Reference File (and not as Work File).",
+    "name": "share_as_reference_files"
+  },
+  {
+    "description": "Returns list of files shared with the job as Work Files.",
+    "name": "get_shared_work_files"
+  },
+  {
+    "description": "Shares selected files as Work Files with a job in a project. The files and the job have to be part of the same project. The operation is finished successfully even if some of the selected files were already shared with the job. If a file was shared with the job as Reference File, it will now be shared as Work File (and not as Reference File).",
+    "name": "share_as_work_files"
+  },
+  {
+    "description": "Stops sharing selected files with a job in a project. The files and the job have to be part of the same project. The operation is finished successfully even if some of the selected files were not shared with the job.",
+    "name": "stop_sharing"
+  },
+  {
+    "description": "Adds file links to the project as added by PM. The following properties can be specified for each file link:\u003cul\u003e\u003cli\u003eurl (required, 400 Bad Request is returned otherwise)\u003c/li\u003e\u003cli\u003ecategory (required, 400 Bad Request is returned otherwise)\u003c/li\u003e\u003cli\u003elanguageIds \u2013 when the file category depends on a list of languages\u003c/li\u003e\u003cli\u003elanguageCombinationIds \u2013 when the file category depends on a list of language combinations\u003c/li\u003e\u003c/ul\u003e",
+    "name": "add_file_links_1"
+  },
+  {
+    "description": "Uploads file to the quote as a file uploaded by PM. Only one file can be uploaded at once. When the upload is finished the file has to be added by specifying its category and languages (see \"PUT /v2/quotes/{quoteId}/files/add\" operation).",
+    "name": "upload_file_3"
+  }
+]
+}

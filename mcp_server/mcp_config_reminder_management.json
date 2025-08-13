@@ -1,0 +1,24 @@
+{
+  "server": {
+    "url": "https://presentation.s.xtrf.eu/home-api"
+  },
+  "authentication": [
+  {
+    "schema_parameters": {
+      "in": "header"
+    },
+    "type": "apiKey",
+    "value": "API_KEY"
+  }
+],
+  "operations": [
+  {
+    "description": "Sends reminders. Returns number of sent e-mails.",
+    "name": "send_reminders"
+  },
+  {
+    "description": "Sends reminder.",
+    "name": "send_reminder"
+  }
+]
+}

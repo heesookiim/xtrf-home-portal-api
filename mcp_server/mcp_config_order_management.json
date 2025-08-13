@@ -1,0 +1,32 @@
+{
+  "server": {
+    "url": "https://presentation.s.xtrf.eu/home-api"
+  },
+  "authentication": [
+  {
+    "schema_parameters": {
+      "in": "header"
+    },
+    "type": "apiKey",
+    "value": "API_KEY"
+  }
+],
+  "operations": [
+  {
+    "description": "Searches for data (ie. customer, task, etc) and returns it in a tabular form.",
+    "name": "browse_j_s_o_n"
+  },
+  {
+    "description": "Updates all view\u0027s information (ie. name, columns, filters, etc).",
+    "name": "update"
+  },
+  {
+    "description": "Returns view\u0027s order settings.",
+    "name": "get_order"
+  },
+  {
+    "description": "Updates view\u0027s order settings.",
+    "name": "update_order"
+  }
+]
+}

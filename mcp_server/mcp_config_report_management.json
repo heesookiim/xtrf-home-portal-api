@@ -1,0 +1,44 @@
+{
+  "server": {
+    "url": "https://presentation.s.xtrf.eu/home-api"
+  },
+  "authentication": [
+  {
+    "schema_parameters": {
+      "in": "header"
+    },
+    "type": "apiKey",
+    "value": "API_KEY"
+  }
+],
+  "operations": [
+  {
+    "description": "Exports reports definition to XML.",
+    "name": "export_to_x_m_l"
+  },
+  {
+    "description": "Imports a report definition from an XML using a file token. To obtain the token, you first need to upload a temporary XML file, as specified in the Files section. Note that the name of the imported report must be unique.",
+    "name": "import_from_x_m_l"
+  },
+  {
+    "description": "Removes a report.",
+    "name": "delete_11"
+  },
+  {
+    "description": "Duplicates a report.",
+    "name": "duplicate_1"
+  },
+  {
+    "description": "Marks report as preferred or not.",
+    "name": "set_preferred"
+  },
+  {
+    "description": "Generates CSV content for a report.",
+    "name": "generate_c_s_v"
+  },
+  {
+    "description": "Generates printer friendly content for a report.",
+    "name": "generate_printer_friendly"
+  }
+]
+}

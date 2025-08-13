@@ -1,0 +1,36 @@
+{
+  "server": {
+    "url": "https://presentation.s.xtrf.eu/home-api"
+  },
+  "authentication": [
+  {
+    "schema_parameters": {
+      "in": "header"
+    },
+    "type": "apiKey",
+    "value": "API_KEY"
+  }
+],
+  "operations": [
+  {
+    "description": "Returns view\u0027s detailed information, suitable for browser.",
+    "name": "get_view_details"
+  },
+  {
+    "description": "Updates all view\u0027s information (ie. name, columns, filters, etc).",
+    "name": "update"
+  },
+  {
+    "description": "Returns view\u0027s permissions.",
+    "name": "get_permissions"
+  },
+  {
+    "description": "Updates view\u0027s permissions.",
+    "name": "update_permissions"
+  },
+  {
+    "description": "This method can be used to determine if hooks are supported.",
+    "name": "are_hooks_supported"
+  }
+]
+}

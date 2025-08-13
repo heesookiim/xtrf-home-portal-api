@@ -1,0 +1,180 @@
+{
+  "server": {
+    "url": "https://presentation.s.xtrf.eu/home-api"
+  },
+  "authentication": [
+  {
+    "schema_parameters": {
+      "in": "header"
+    },
+    "type": "apiKey",
+    "value": "API_KEY"
+  }
+],
+  "operations": [
+  {
+    "description": "Returns quotes\u0027 internal identifiers.",
+    "name": "get_all_ids_7"
+  },
+  {
+    "description": "Removes a quote.",
+    "name": "delete_13"
+  },
+  {
+    "description": "Returns quote details. If the specified quote ID refers to Smart Quote, 400 Bad Request is returned instead.",
+    "name": "get_by_id_8"
+  },
+  {
+    "description": "Sends a quote for customer confirmation. Quote status is changed to SENT and a document is sent to the customer.",
+    "name": "send_1"
+  },
+  {
+    "description": "Returns custom fields of a given quote.",
+    "name": "get_custom_fields_6"
+  },
+  {
+    "description": "Updates custom fields of a given quote.",
+    "name": "update_custom_fields_4"
+  },
+  {
+    "description": "Returns dates of a given quote.",
+    "name": "get_dates_2"
+  },
+  {
+    "description": "Returns finance of a given quote.",
+    "name": "get_finance_1"
+  },
+  {
+    "description": "Updates a payable.",
+    "name": "update_payable_1"
+  },
+  {
+    "description": "Adds a receivable.",
+    "name": "create_receivable_1"
+  },
+  {
+    "description": "Updates a receivable.",
+    "name": "update_receivable_1"
+  },
+  {
+    "description": "Returns instructions of a given quote.",
+    "name": "get_instructions_1"
+  },
+  {
+    "description": "Updates instructions of a given quote.",
+    "name": "update_instructions_2"
+  },
+  {
+    "description": "Creates a new language combination for a given quote without creating a task.",
+    "name": "create_language_combination_1"
+  },
+  {
+    "description": "Starts a quote.",
+    "name": "start"
+  },
+  {
+    "description": "Creates a new task for a given quote. Required fields are presented in the example.",
+    "name": "create_task_1"
+  },
+  {
+    "description": "Updates Internal Notes for a project.",
+    "name": "update_internal_notes"
+  },
+  {
+    "description": "Creates a new Smart Quote. If the specified service ID refers to Classic Quote, 400 Bad Request is returned instead.",
+    "name": "create_7"
+  },
+  {
+    "description": "Returns quote details. If the specified quote ID refers to Classic Quote, 400 Bad Request is returned instead.",
+    "name": "get_by_id_10"
+  },
+  {
+    "description": "Updates Business Days for a quote.",
+    "name": "update_business_days"
+  },
+  {
+    "description": "Returns Client Contacts information for a quote.",
+    "name": "get_contacts_3"
+  },
+  {
+    "description": "Updates Client Contacts for a quote.",
+    "name": "update_contacts_3"
+  },
+  {
+    "description": "Updates Client Notes for a quote.",
+    "name": "update_client_notes_1"
+  },
+  {
+    "description": "Updates Client Reference Number for a quote.",
+    "name": "update_client_reference_number_1"
+  },
+  {
+    "description": "Updates a custom field with a specified key in a quote.",
+    "name": "update_custom_field_3"
+  },
+  {
+    "description": "Updates Expected Delivery Date for a quote.",
+    "name": "update_expected_delivery_date"
+  },
+  {
+    "description": "Returns list of files in a quote. Only files added to the quote (i.e. files that have assigned category and languages) are listed.",
+    "name": "get_files_1"
+  },
+  {
+    "description": "Adds files to the quote as added by PM. The files have to be uploaded beforehand (see \"POST v2/quotes/{quoteId}/files/upload\" operation). The following properties can be specified for each file:\u003cul\u003e\u003cli\u003ecategory (required, 400 Bad Request is returned otherwise)\u003c/li\u003e\u003cli\u003elanguageIds \u2013 when the file category depends on a list of languages\u003c/li\u003e\u003cli\u003elanguageCombinationIds \u2013 when the file category depends on a list of language combinations\u003c/li\u003e\u003c/ul\u003e",
+    "name": "add_files_2"
+  },
+  {
+    "description": "Uploads file to the quote as a file uploaded by PM. Only one file can be uploaded at once. When the upload is finished the file has to be added by specifying its category and languages (see \"PUT /v2/quotes/{quoteId}/files/add\" operation).",
+    "name": "upload_file_3"
+  },
+  {
+    "description": "Returns finance information for a quote.",
+    "name": "get_finance_3"
+  },
+  {
+    "description": "Adds a payable to a quote.",
+    "name": "create_payable_3"
+  },
+  {
+    "description": "Adds a receivable to a quote.",
+    "name": "create_receivable_3"
+  },
+  {
+    "description": "Updates Internal Notes for a quote.",
+    "name": "update_internal_notes_1"
+  },
+  {
+    "description": "Returns list of jobs in a quote.",
+    "name": "get_jobs_1"
+  },
+  {
+    "description": "Updates Quote Expiry Date for a quote.",
+    "name": "update_quote_expiry"
+  },
+  {
+    "description": "Updates source language for a quote.",
+    "name": "update_source_language_1"
+  },
+  {
+    "description": "Updates specialization for a quote.",
+    "name": "update_specialization_1"
+  },
+  {
+    "description": "Changes quote status if possible (400 Bad Request is returned otherwise). The status has to be specified using one of the following keys: \u003cul\u003e\u003cli\u003ePENDING \u2013 available when the job has one of the following statuses: REQUESTED, REJECTED\u003c/li\u003e\u003cli\u003eSENT \u2013 available when the job has one of the following statuses: PENDING\u003c/li\u003e\u003cli\u003eAPPROVED \u2013 available when the job has one of the following statuses: REQUESTED, PENDING, SENT, APPROVED_BY_CLIENT\u003c/li\u003e\u003cli\u003eREJECTED \u2013 available when the job has one of the following statuses: REQUESTED, PENDING, SENT\u003c/li\u003e\u003c/ul\u003e",
+    "name": "change_status_3"
+  },
+  {
+    "description": "Updates target languages for a quote.",
+    "name": "update_target_languages_1"
+  },
+  {
+    "description": "Updates instructions for all vendors performing the jobs in a quote. See also \"PUT /jobs/{jobId}/instructions\" for updating instructions for a specific job in a project or quote.",
+    "name": "update_vendor_instructions_1"
+  },
+  {
+    "description": "Updates volume for a quote.",
+    "name": "update_volume_1"
+  }
+]
+}

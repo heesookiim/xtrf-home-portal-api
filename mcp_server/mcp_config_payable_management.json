@@ -1,0 +1,68 @@
+{
+  "server": {
+    "url": "https://presentation.s.xtrf.eu/home-api"
+  },
+  "authentication": [
+  {
+    "schema_parameters": {
+      "in": "header"
+    },
+    "type": "apiKey",
+    "value": "API_KEY"
+  }
+],
+  "operations": [
+  {
+    "description": "Adds a payable to a project.",
+    "name": "create_payable"
+  },
+  {
+    "description": "Deletes a payable.",
+    "name": "delete_payable"
+  },
+  {
+    "description": "Updates a payable.",
+    "name": "update_payable"
+  },
+  {
+    "description": "Removes a quote.",
+    "name": "delete_13"
+  },
+  {
+    "description": "Adds a payable.",
+    "name": "create_payable_1"
+  },
+  {
+    "description": "Deletes a payable.",
+    "name": "delete_payable_1"
+  },
+  {
+    "description": "Updates a payable.",
+    "name": "update_payable_1"
+  },
+  {
+    "description": "Adds a payable to a project.",
+    "name": "create_payable_2"
+  },
+  {
+    "description": "Deletes a payable.",
+    "name": "delete_payable_2"
+  },
+  {
+    "description": "Updates a payable.",
+    "name": "update_payable_2"
+  },
+  {
+    "description": "Adds a payable to a quote.",
+    "name": "create_payable_3"
+  },
+  {
+    "description": "Deletes a payable.",
+    "name": "delete_payable_3"
+  },
+  {
+    "description": "Updates a payable.",
+    "name": "update_payable_3"
+  }
+]
+}

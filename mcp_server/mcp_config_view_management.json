@@ -1,0 +1,120 @@
+{
+  "server": {
+    "url": "https://presentation.s.xtrf.eu/home-api"
+  },
+  "authentication": [
+  {
+    "schema_parameters": {
+      "in": "header"
+    },
+    "type": "apiKey",
+    "value": "API_KEY"
+  }
+],
+  "operations": [
+  {
+    "description": "Searches for data (ie. customer, task, etc) and returns it in a tabular form.",
+    "name": "browse_j_s_o_n"
+  },
+  {
+    "description": "Returns current view\u0027s detailed information, suitable for browser.",
+    "name": "get_current_view_details"
+  },
+  {
+    "description": "Returns view\u0027s detailed information, suitable for browser.",
+    "name": "get_view_details"
+  },
+  {
+    "description": "Selects given view as current and returns its detailed information, suitable for browser.",
+    "name": "select_view_and_get_its_details"
+  },
+  {
+    "description": "Returns views\u0027 brief.",
+    "name": "get_views_brief"
+  },
+  {
+    "description": "Creates view for given class.",
+    "name": "create"
+  },
+  {
+    "description": "Removes a view. No content is returned upon success (204).",
+    "name": "delete"
+  },
+  {
+    "description": "Returns all view\u0027s information (ie. name, columns, filters, etc).",
+    "name": "get"
+  },
+  {
+    "description": "Updates all view\u0027s information (ie. name, columns, filters, etc).",
+    "name": "update"
+  },
+  {
+    "description": "Returns columns defined in view.",
+    "name": "get_columns"
+  },
+  {
+    "description": "Updates columns in view.",
+    "name": "update_columns"
+  },
+  {
+    "description": "Deletes a single column from view.",
+    "name": "delete_column"
+  },
+  {
+    "description": "Returns column\u0027s specific settings. For example when column describes money amount we can decide whether it should display currency or not.",
+    "name": "get_column_settings"
+  },
+  {
+    "description": "Updates column\u0027s specific settings. For example when column describes money amount we can decide whether it should display currency or not.",
+    "name": "update_column_settings"
+  },
+  {
+    "description": "Returns view\u0027s filter.",
+    "name": "get_filter"
+  },
+  {
+    "description": "Updates view\u0027s filter.",
+    "name": "update_filter"
+  },
+  {
+    "description": "Updates view\u0027s filter property.",
+    "name": "update_filter_property"
+  },
+  {
+    "description": "Returns view\u0027s order settings.",
+    "name": "get_order"
+  },
+  {
+    "description": "Updates view\u0027s order settings.",
+    "name": "update_order"
+  },
+  {
+    "description": "Returns view\u0027s permissions.",
+    "name": "get_permissions"
+  },
+  {
+    "description": "Updates view\u0027s permissions.",
+    "name": "update_permissions"
+  },
+  {
+    "description": "Returns view\u0027s settings (ie. name).",
+    "name": "get_settings"
+  },
+  {
+    "description": "Updates view\u0027s settings.",
+    "name": "update_settings"
+  },
+  {
+    "description": "Returns view\u0027s local settings (for current user).",
+    "name": "get_local_settings"
+  },
+  {
+    "description": "Updates view\u0027s local settings (for current user).",
+    "name": "update_local_settings"
+  },
+  {
+    "description": "Runs a specified macro on a specified list of items (\"list\" variable in the macro code). The list of items can be empty if the macro doesn\u0027t use it. Additional custom parameters can be provided to the macro when necessary (\"params\" variable in the macro code).   \u003cBR\u003eNote: Macros that support parameters can be also run from GUI (Views in Home Portal),so they should also handle the empty parameters map (e.g. by defining default values when parameters are not provided).",
+    "name": "run"
+  }
+]
+}

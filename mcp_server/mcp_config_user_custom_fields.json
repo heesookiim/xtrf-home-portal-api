@@ -1,0 +1,36 @@
+{
+  "server": {
+    "url": "https://presentation.s.xtrf.eu/home-api"
+  },
+  "authentication": [
+  {
+    "schema_parameters": {
+      "in": "header"
+    },
+    "type": "apiKey",
+    "value": "API_KEY"
+  }
+],
+  "operations": [
+  {
+    "description": "Returns list of simple users representations",
+    "name": "get_all_names_with_ids_1"
+  },
+  {
+    "description": "Returns custom fields of a given user.",
+    "name": "get_custom_fields_4"
+  },
+  {
+    "description": "Updates custom fields of a given user.",
+    "name": "update_custom_fields_2"
+  },
+  {
+    "description": "Returns custom field of a given user.",
+    "name": "get_custom_field_1"
+  },
+  {
+    "description": "Updates given custom field of a given user.",
+    "name": "update_custom_field_1"
+  }
+]
+}

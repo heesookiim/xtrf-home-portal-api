@@ -1,0 +1,68 @@
+{
+  "server": {
+    "url": "https://presentation.s.xtrf.eu/home-api"
+  },
+  "authentication": [
+  {
+    "schema_parameters": {
+      "in": "header"
+    },
+    "type": "apiKey",
+    "value": "API_KEY"
+  }
+],
+  "operations": [
+  {
+    "description": "Adds a receivable to a project.",
+    "name": "create_receivable"
+  },
+  {
+    "description": "Deletes a receivable.",
+    "name": "delete_receivable"
+  },
+  {
+    "description": "Updates a receivable.",
+    "name": "update_receivable"
+  },
+  {
+    "description": "Removes a quote.",
+    "name": "delete_13"
+  },
+  {
+    "description": "Adds a receivable.",
+    "name": "create_receivable_1"
+  },
+  {
+    "description": "Deletes a receivable.",
+    "name": "delete_receivable_1"
+  },
+  {
+    "description": "Updates a receivable.",
+    "name": "update_receivable_1"
+  },
+  {
+    "description": "Adds a receivable to a project.",
+    "name": "create_receivable_2"
+  },
+  {
+    "description": "Deletes a receivable.",
+    "name": "delete_receivable_2"
+  },
+  {
+    "description": "Updates a receivable.",
+    "name": "update_receivable_2"
+  },
+  {
+    "description": "Adds a receivable to a quote.",
+    "name": "create_receivable_3"
+  },
+  {
+    "description": "Deletes a receivable.",
+    "name": "delete_receivable_3"
+  },
+  {
+    "description": "Updates a receivable.",
+    "name": "update_receivable_3"
+  }
+]
+}

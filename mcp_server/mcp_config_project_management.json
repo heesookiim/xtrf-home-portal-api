@@ -1,0 +1,240 @@
+{
+  "server": {
+    "url": "https://presentation.s.xtrf.eu/home-api"
+  },
+  "authentication": [
+  {
+    "schema_parameters": {
+      "in": "header"
+    },
+    "type": "apiKey",
+    "value": "API_KEY"
+  }
+],
+  "operations": [
+  {
+    "description": "Creates a new Classic Project. If the specified service ID refers to Smart Project, 400 Bad Request is returned instead.",
+    "name": "create_5"
+  },
+  {
+    "description": "Returns projects\u0027 internal identifiers.",
+    "name": "get_all_ids_6"
+  },
+  {
+    "description": "Removes a project.",
+    "name": "delete_12"
+  },
+  {
+    "description": "Returns project details. If the specified project ID refers to Smart Project, 400 Bad Request is returned instead.",
+    "name": "get_by_id_7"
+  },
+  {
+    "description": "Returns contacts of a given project.",
+    "name": "get_contacts"
+  },
+  {
+    "description": "Updates contacts of a given project.",
+    "name": "update_contacts"
+  },
+  {
+    "description": "Returns custom fields of a given project.",
+    "name": "get_custom_fields_5"
+  },
+  {
+    "description": "Updates custom fields of a given project.",
+    "name": "update_custom_fields_3"
+  },
+  {
+    "description": "Returns dates of a given project.",
+    "name": "get_dates_1"
+  },
+  {
+    "description": "Updates dates of a given project.",
+    "name": "update_dates_1"
+  },
+  {
+    "description": "Returns finance of a given project.",
+    "name": "get_finance"
+  },
+  {
+    "description": "Adds a payable to a project.",
+    "name": "create_payable"
+  },
+  {
+    "description": "Adds a receivable to a project.",
+    "name": "create_receivable"
+  },
+  {
+    "description": "Returns instructions of a given project.",
+    "name": "get_instructions"
+  },
+  {
+    "description": "Updates instructions of a given project.",
+    "name": "update_instructions_1"
+  },
+  {
+    "description": "Creates a new language combination for a given project without creating a task.",
+    "name": "create_language_combination"
+  },
+  {
+    "description": "Creates a new task for a given project.\u003cp\u003e   Required fields:   \u003cul\u003e     \u003cli\u003elanguageCombination\u003c/li\u003e     \u003cli\u003especializationId\u003c/li\u003e     \u003cli\u003eworkflowId\u003c/li\u003e   \u003c/ul\u003e \u003c/p\u003e",
+    "name": "create_task"
+  },
+  {
+    "description": "Removes a task.",
+    "name": "delete_14"
+  },
+  {
+    "description": "Updates instructions of a given task.",
+    "name": "update_instructions_3"
+  },
+  {
+    "description": "Starts a task.",
+    "name": "start_1"
+  },
+  {
+    "description": "",
+    "name": "get_by_external_id"
+  },
+  {
+    "description": "Adds file link to the project as a link delivered in the job. The following properties can be specified for each file link:\u003cul\u003e\u003cli\u003eurl (required, 400 Bad Request is returned otherwise)\u003c/li\u003e\u003cli\u003ecategory (required, 400 Bad Request is returned otherwise)\u003c/li\u003e\u003cli\u003elanguageIds \u2013 when the file category depends on a list of languages\u003c/li\u003e\u003cli\u003elanguageCombinationIds \u2013 when the file category depends on a list of language combinations\u003c/li\u003e\u003c/ul\u003e",
+    "name": "add_file_links"
+  },
+  {
+    "description": "Updates instructions for a job. See also \"PUT /projects/{projectId}/vendorInstructions\" and \"PUT /quotes/{quoteId}/vendorInstructions\" for updating instructions for all jobs in a project or quote.",
+    "name": "update_instructions_4"
+  },
+  {
+    "description": "Assigns vendor to a job in a project.",
+    "name": "assign_vendor_1"
+  },
+  {
+    "description": "Creates a new Smart Project. If the specified service ID refers to Classic Project, 400 Bad Request is returned instead.",
+    "name": "create_6"
+  },
+  {
+    "description": "Returns project details.",
+    "name": "get_by_external_id_1"
+  },
+  {
+    "description": "Returns project details. If the specified project ID refers to Classic Project, 400 Bad Request is returned instead.",
+    "name": "get_by_id_9"
+  },
+  {
+    "description": "Returns process id.",
+    "name": "add_job_to_process"
+  },
+  {
+    "description": "Returns if cat tool project is created or queued.",
+    "name": "get_c_a_t_tool_project_info"
+  },
+  {
+    "description": "Returns Client Contacts information for a project",
+    "name": "get_contacts_2"
+  },
+  {
+    "description": "Updates Client Contacts for a project.",
+    "name": "update_contacts_2"
+  },
+  {
+    "description": "Updates Client Deadline for a project.",
+    "name": "update_client_deadline"
+  },
+  {
+    "description": "Updates Client Notes for a project.",
+    "name": "update_client_notes"
+  },
+  {
+    "description": "Updates Client Reference Number for a project.",
+    "name": "update_client_reference_number"
+  },
+  {
+    "description": "Returns a list of custom field keys and values for a project.",
+    "name": "get_custom_fields_8"
+  },
+  {
+    "description": "Updates a custom field with a specified key in a project",
+    "name": "update_custom_field_2"
+  },
+  {
+    "description": "Returns list of files in a project. Only files added to the project (i.e. files that have assigned category and languages) are listed.",
+    "name": "get_files"
+  },
+  {
+    "description": "Adds files to the project as added by PM. The files have to be uploaded beforehand (see \"POST /v2/projects/{projectId}/files/upload\" operation). The following properties can be specified for each file:\u003cul\u003e\u003cli\u003ecategory (required, 400 Bad Request is returned otherwise)\u003c/li\u003e\u003cli\u003elanguageIds \u2013 when the file category depends on a list of languages\u003c/li\u003e\u003cli\u003elanguageCombinationIds \u2013 when the file category depends on a list of language combinations\u003c/li\u003e\u003c/ul\u003e",
+    "name": "add_files_1"
+  },
+  {
+    "description": "",
+    "name": "add_external_file_links"
+  },
+  {
+    "description": "Adds file links to the project as added by PM. The following properties can be specified for each file link:\u003cul\u003e\u003cli\u003eurl (required, 400 Bad Request is returned otherwise)\u003c/li\u003e\u003cli\u003ecategory (required, 400 Bad Request is returned otherwise)\u003c/li\u003e\u003cli\u003elanguageIds \u2013 when the file category depends on a list of languages\u003c/li\u003e\u003cli\u003elanguageCombinationIds \u2013 when the file category depends on a list of language combinations\u003c/li\u003e\u003c/ul\u003e",
+    "name": "add_file_links_1"
+  },
+  {
+    "description": "Returns list of files in a project, that are ready to be delivered to client. A file is considered deliverable to client when all of the following criteria are met:\u003cul\u003e\u003cli\u003ethe file was added to a job in the last step in the process\u003c/li\u003e\u003cli\u003ethe file is marked as verified (if it was added in a verification step and the file is verifiable, according to its category)\u003c/li\u003e\u003cli\u003ethe job is finished (has Ready status)\u003c/li\u003e\u003c/ul\u003e",
+    "name": "get_deliverable_files"
+  },
+  {
+    "description": "Uploads file to the project as a file uploaded by PM. Only one file can be uploaded at once. When the upload is finished the file has to be added by specifying its category and languages (see \"PUT /v2/projects/{projectId}/files/add\" operation",
+    "name": "upload_file_2"
+  },
+  {
+    "description": "Returns finance information for a project.",
+    "name": "get_finance_2"
+  },
+  {
+    "description": "Adds a payable to a project.",
+    "name": "create_payable_2"
+  },
+  {
+    "description": "Adds a receivable to a project.",
+    "name": "create_receivable_2"
+  },
+  {
+    "description": "Updates Internal Notes for a project.",
+    "name": "update_internal_notes"
+  },
+  {
+    "description": "Returns list of jobs in a project.",
+    "name": "get_jobs"
+  },
+  {
+    "description": "Updates Order Date for a project.",
+    "name": "update_ordered_on"
+  },
+  {
+    "description": "Returns process id.",
+    "name": "get_process_id"
+  },
+  {
+    "description": "Updates source language for a project.",
+    "name": "update_source_language"
+  },
+  {
+    "description": "Updates specialization for a project.",
+    "name": "update_specialization"
+  },
+  {
+    "description": "Changes project status if possible (400 Bad Request is returned otherwise). The status has to be specified using one of the following keys: \u003cul\u003e\u003cli\u003eCANCELLED \u2013 available when the job has one of the following statuses: OPEN, STARTED\u003c/li\u003e\u003c/ul\u003e",
+    "name": "change_status_2"
+  },
+  {
+    "description": "Updates target languages for a project.",
+    "name": "update_target_languages"
+  },
+  {
+    "description": "Updates instructions for all vendors performing the jobs in a project. See also \"PUT /jobs/{jobId}/instructions\" for updating instructions for a specific job in a project or quote.",
+    "name": "update_vendor_instructions"
+  },
+  {
+    "description": "Updates volume for a project.",
+    "name": "update_volume"
+  },
+  {
+    "description": "Returns a list of custom field keys and values for a project.",
+    "name": "get_custom_fields_9"
+  }
+]
+}

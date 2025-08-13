@@ -1,0 +1,36 @@
+{
+  "server": {
+    "url": "https://presentation.s.xtrf.eu/home-api"
+  },
+  "authentication": [
+  {
+    "schema_parameters": {
+      "in": "header"
+    },
+    "type": "apiKey",
+    "value": "API_KEY"
+  }
+],
+  "operations": [
+  {
+    "description": "Returns active workflows list",
+    "name": "get_all_active"
+  },
+  {
+    "description": "Returns workflows list. Both active and not active ones.",
+    "name": "get_all_3"
+  },
+  {
+    "description": "Returns all subscriptions. Subscriptions are automatically removed if they do not work (ie. if 404 status is returned). To improve notification reliability one can use this method to check if subscription is still active and re-subscribe if necessary.",
+    "name": "get_all_4"
+  },
+  {
+    "description": "Subscribe to event. Returns subscription Id.",
+    "name": "subscribe"
+  },
+  {
+    "description": "Unsubscribe from job status changed event",
+    "name": "unsubscribe"
+  }
+]
+}

@@ -1,0 +1,44 @@
+{
+  "server": {
+    "url": "https://presentation.s.xtrf.eu/home-api"
+  },
+  "authentication": [
+  {
+    "schema_parameters": {
+      "in": "header"
+    },
+    "type": "apiKey",
+    "value": "API_KEY"
+  }
+],
+  "operations": [
+  {
+    "description": "Searches for data (ie. customer, task, etc) and returns it in a tabular form.",
+    "name": "browse_j_s_o_n"
+  },
+  {
+    "description": "Returns current view\u0027s detailed information, suitable for browser.",
+    "name": "get_current_view_details"
+  },
+  {
+    "description": "Returns view\u0027s detailed information, suitable for browser.",
+    "name": "get_view_details"
+  },
+  {
+    "description": "Updates all view\u0027s information (ie. name, columns, filters, etc).",
+    "name": "update"
+  },
+  {
+    "description": "Returns view\u0027s filter.",
+    "name": "get_filter"
+  },
+  {
+    "description": "Updates view\u0027s filter.",
+    "name": "update_filter"
+  },
+  {
+    "description": "Updates view\u0027s filter property.",
+    "name": "update_filter_property"
+  }
+]
+}

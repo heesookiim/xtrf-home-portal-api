@@ -1,0 +1,36 @@
+{
+  "server": {
+    "url": "https://presentation.s.xtrf.eu/home-api"
+  },
+  "authentication": [
+  {
+    "schema_parameters": {
+      "in": "header"
+    },
+    "type": "apiKey",
+    "value": "API_KEY"
+  }
+],
+  "operations": [
+  {
+    "description": "Returns active dictionary entities for all types.",
+    "name": "get_active"
+  },
+  {
+    "description": "\u003cdiv\u003e   \u003cp\u003e     XTRF holds many user-defined dictionaries (ie. countries).     Each dictionary contains a set of values (ie. Poland or Germany).     A default value may be defined for a dictionary.   \u003c/p\u003e   \u003cp\u003e     Dictionary values are identified using internal identifier which is constant and unique among other values from the same dictionary.     Please note that name used in dictionary values is presented in the locale of the current identity.     The same dictionary value can have different names, ie. \"Poland\" for one user, \"Polska\" for another one.   \u003c/p\u003e   \u003cp\u003e     Possible dictionary types with short explanation:     \u003cul\u003e       \u003cli\u003ecalculationUnit - predefined values of how to calculate the volume of work into the price\u003c/li\u003e       \u003cli\u003ecategory - labels to organize data on the platform\u003c/li\u003e       \u003cli\u003ecountry - list of countries used on the platform\u003c/li\u003e       \u003cli\u003ecurrency - currencies used in financial operations in the system\u003c/li\u003e       \u003cli\u003eindustry - industry sectors which clients specialize in\u003c/li\u003e       \u003cli\u003ejobType - services offered by a company used in customized workflows\u003c/li\u003e       \u003cli\u003elanguage - list of languages and its values used on the platform\u003c/li\u003e       \u003cli\u003eleadSource - lead/recruitment places where new clients and vendors may be found\u003c/li\u003e       \u003cli\u003epersonDepartment - departments in which contact person may be assigned to\u003c/li\u003e       \u003cli\u003epersonPosition - positions in which user may be associated with\u003c/li\u003e       \u003cli\u003eprovince - states and provinces used in various documents on the platform\u003c/li\u003e       \u003cli\u003especialization - list of specific qualifications required to perform a specific job in the task, for ex. medical, military\u003c/li\u003e     \u003c/ul\u003e   \u003c/p\u003e \u003c/div\u003e",
+    "name": "get_all_1"
+  },
+  {
+    "description": "Returns active values from a given dictionary.",
+    "name": "get_active_by_type"
+  },
+  {
+    "description": "Returns all values (both active and not active) from a given dictionary.",
+    "name": "get_all_by_type"
+  },
+  {
+    "description": "Returns specific value from a given dictionary.",
+    "name": "get_by_type_and_id"
+  }
+]
+}

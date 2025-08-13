@@ -1,0 +1,44 @@
+{
+  "server": {
+    "url": "https://presentation.s.xtrf.eu/home-api"
+  },
+  "authentication": [
+  {
+    "schema_parameters": {
+      "in": "header"
+    },
+    "type": "apiKey",
+    "value": "API_KEY"
+  }
+],
+  "operations": [
+  {
+    "description": "Returns payment terms of a given client invoice.",
+    "name": "get_payment_terms"
+  },
+  {
+    "description": "Returns all payments for the client invoice.",
+    "name": "get_payments"
+  },
+  {
+    "description": "Adds a new payment to the client invoice. The invoice payment status (Not Paid, Partially Paid, Fully Paid) is automatically recalculated.",
+    "name": "create_payment"
+  },
+  {
+    "description": "Removes a customer payment.",
+    "name": "delete_2"
+  },
+  {
+    "description": "Returns all payments for the vendor invoice.",
+    "name": "get_payments_1"
+  },
+  {
+    "description": "Creates a new payment on the vendor account and assigns the payment to the invoice.",
+    "name": "create_payment_1"
+  },
+  {
+    "description": "Removes a provider payment.",
+    "name": "delete_7"
+  }
+]
+}

@@ -1,0 +1,180 @@
+{
+  "server": {
+    "url": "https://presentation.s.xtrf.eu/home-api"
+  },
+  "authentication": [
+  {
+    "schema_parameters": {
+      "in": "header"
+    },
+    "type": "apiKey",
+    "value": "API_KEY"
+  }
+],
+  "operations": [
+  {
+    "description": "Returns list of simple clients representations",
+    "name": "get_all_names_with_ids"
+  },
+  {
+    "description": "Creates a new client. All available fields are presented in PUT request.\u003cp\u003e   Required fields:   \u003cul\u003e     \u003cli\u003ename\u003c/li\u003e     \u003cli\u003efullName\u003c/li\u003e     \u003cli\u003econtact -\u003e emails -\u003e primary\u003c/li\u003e   \u003c/ul\u003e \u003c/p\u003e",
+    "name": "create_3"
+  },
+  {
+    "description": "Returns clients\u0027 internal identifiers.",
+    "name": "get_all_ids_2"
+  },
+  {
+    "description": "Creates a new person. Required fields are presented in the example. Other fields (from PUT) may also be specified here.",
+    "name": "create_2"
+  },
+  {
+    "description": "Returns persons\u0027 internal identifiers.",
+    "name": "get_all_ids_1"
+  },
+  {
+    "description": "Removes a person.",
+    "name": "delete_3"
+  },
+  {
+    "description": "Returns person details.",
+    "name": "get_by_id_1"
+  },
+  {
+    "description": "Only specified fields will be changed. One may not specify embeddable fields here - use separate API calls for updating them.",
+    "name": "update_1"
+  },
+  {
+    "description": "Returns contact of a given person.",
+    "name": "get_contact"
+  },
+  {
+    "description": "Updates contact of a given person. Sets that this person uses specific address and contact (not the one from customer).",
+    "name": "update_contact"
+  },
+  {
+    "description": "Returns custom fields of a given person.",
+    "name": "get_custom_fields"
+  },
+  {
+    "description": "Updates custom fields of a given person.",
+    "name": "update_custom_fields"
+  },
+  {
+    "description": "Removes a client.",
+    "name": "delete_5"
+  },
+  {
+    "description": "Updates address of a given client.",
+    "name": "update_address"
+  },
+  {
+    "description": "Returns contact of a given client.",
+    "name": "get_contact_1"
+  },
+  {
+    "description": "Updates contact of a given client.",
+    "name": "update_contact_1"
+  },
+  {
+    "description": "Returns custom fields of a given client.",
+    "name": "get_custom_fields_1"
+  },
+  {
+    "description": "Updates custom fields of a given client.",
+    "name": "update_custom_fields_1"
+  },
+  {
+    "description": "Returns custom field of a given client.",
+    "name": "get_custom_field"
+  },
+  {
+    "description": "Updates given custom field of a given client.",
+    "name": "update_custom_field"
+  },
+  {
+    "description": "Returns contacts of a given project.",
+    "name": "get_contacts"
+  },
+  {
+    "description": "Updates contacts of a given project.",
+    "name": "update_contacts"
+  },
+  {
+    "description": "Returns persons\u0027 internal identifiers.",
+    "name": "get_all_ids_4"
+  },
+  {
+    "description": "Removes a person.",
+    "name": "delete_8"
+  },
+  {
+    "description": "Returns person details.",
+    "name": "get_by_id_4"
+  },
+  {
+    "description": "Returns contact of a given person.",
+    "name": "get_contact_2"
+  },
+  {
+    "description": "Returns custom fields of a given person.",
+    "name": "get_custom_fields_2"
+  },
+  {
+    "description": "Returns contact of a given provider.",
+    "name": "get_contact_3"
+  },
+  {
+    "description": "Returns custom fields of a given provider.",
+    "name": "get_custom_fields_3"
+  },
+  {
+    "description": "Returns contacts of a given task.",
+    "name": "get_contacts_1"
+  },
+  {
+    "description": "Updates contacts of a given task.",
+    "name": "update_contacts_1"
+  },
+  {
+    "description": "Returns list of simple users representations",
+    "name": "get_all_names_with_ids_1"
+  },
+  {
+    "description": "Returns custom fields of a given user.",
+    "name": "get_custom_fields_4"
+  },
+  {
+    "description": "Returns custom field of a given user.",
+    "name": "get_custom_field_1"
+  },
+  {
+    "description": "Updates given custom field of a given user.",
+    "name": "update_custom_field_1"
+  },
+  {
+    "description": "Returns Client Contacts information for a project",
+    "name": "get_contacts_2"
+  },
+  {
+    "description": "Updates Client Contacts for a project.",
+    "name": "update_contacts_2"
+  },
+  {
+    "description": "Returns a list of custom field keys and values for a project.",
+    "name": "get_custom_fields_8"
+  },
+  {
+    "description": "Returns Client Contacts information for a quote.",
+    "name": "get_contacts_3"
+  },
+  {
+    "description": "Returns a list of custom field keys and values for a project.",
+    "name": "get_custom_fields_9"
+  },
+  {
+    "description": "Updates a custom field with a specified key in a quote.",
+    "name": "update_custom_field_3"
+  }
+]
+}

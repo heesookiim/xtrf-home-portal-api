@@ -1,0 +1,84 @@
+{
+  "server": {
+    "url": "https://presentation.s.xtrf.eu/home-api"
+  },
+  "authentication": [
+  {
+    "schema_parameters": {
+      "in": "header"
+    },
+    "type": "apiKey",
+    "value": "API_KEY"
+  }
+],
+  "operations": [
+  {
+    "description": "Removes a provider invoice.",
+    "name": "delete_6"
+  },
+  {
+    "description": "Returns provider invoice details.",
+    "name": "get_by_id_3"
+  },
+  {
+    "description": "Sends a provider invoice.",
+    "name": "send"
+  },
+  {
+    "description": "Removes a provider payment.",
+    "name": "delete_7"
+  },
+  {
+    "description": "Returns custom fields of a given person.",
+    "name": "get_custom_fields"
+  },
+  {
+    "description": "Updates custom fields of a given person.",
+    "name": "update_custom_fields"
+  },
+  {
+    "description": "Returns providers\u0027 internal identifiers.",
+    "name": "get_all_ids_5"
+  },
+  {
+    "description": "Returns custom fields of a given person.",
+    "name": "get_custom_fields_2"
+  },
+  {
+    "description": "Removes a provider.",
+    "name": "delete_10"
+  },
+  {
+    "description": "Returns provider details.",
+    "name": "get_by_id_5"
+  },
+  {
+    "description": "Returns address of a given provider.",
+    "name": "get_address_1"
+  },
+  {
+    "description": "Returns competencies of a given provider.",
+    "name": "get_competencies"
+  },
+  {
+    "description": "Returns contact of a given provider.",
+    "name": "get_contact_3"
+  },
+  {
+    "description": "Returns correspondence address of a given provider.",
+    "name": "get_correspondence_address_1"
+  },
+  {
+    "description": "Returns custom fields of a given provider.",
+    "name": "get_custom_fields_3"
+  },
+  {
+    "description": "Sends invitations to Vendor Portal.",
+    "name": "send_invitations_1"
+  },
+  {
+    "description": "",
+    "name": "get_by_external_id"
+  }
+]
+}

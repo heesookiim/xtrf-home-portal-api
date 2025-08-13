@@ -1,0 +1,128 @@
+{
+  "server": {
+    "url": "https://presentation.s.xtrf.eu/home-api"
+  },
+  "authentication": [
+  {
+    "schema_parameters": {
+      "in": "header"
+    },
+    "type": "apiKey",
+    "value": "API_KEY"
+  }
+],
+  "operations": [
+  {
+    "description": "Returns finance of a given project.",
+    "name": "get_finance"
+  },
+  {
+    "description": "Adds a payable to a project.",
+    "name": "create_payable"
+  },
+  {
+    "description": "Deletes a payable.",
+    "name": "delete_payable"
+  },
+  {
+    "description": "Updates a payable.",
+    "name": "update_payable"
+  },
+  {
+    "description": "Adds a receivable to a project.",
+    "name": "create_receivable"
+  },
+  {
+    "description": "Deletes a receivable.",
+    "name": "delete_receivable"
+  },
+  {
+    "description": "Updates a receivable.",
+    "name": "update_receivable"
+  },
+  {
+    "description": "Sends a quote for customer confirmation. Quote status is changed to SENT and a document is sent to the customer.",
+    "name": "send_1"
+  },
+  {
+    "description": "Returns finance of a given quote.",
+    "name": "get_finance_1"
+  },
+  {
+    "description": "Deletes a payable.",
+    "name": "delete_payable_1"
+  },
+  {
+    "description": "Updates a payable.",
+    "name": "update_payable_1"
+  },
+  {
+    "description": "Adds a receivable.",
+    "name": "create_receivable_1"
+  },
+  {
+    "description": "Deletes a receivable.",
+    "name": "delete_receivable_1"
+  },
+  {
+    "description": "Updates a receivable.",
+    "name": "update_receivable_1"
+  },
+  {
+    "description": "Returns finance information for a project.",
+    "name": "get_finance_2"
+  },
+  {
+    "description": "Adds a payable to a project.",
+    "name": "create_payable_2"
+  },
+  {
+    "description": "Deletes a payable.",
+    "name": "delete_payable_2"
+  },
+  {
+    "description": "Updates a payable.",
+    "name": "update_payable_2"
+  },
+  {
+    "description": "Adds a receivable to a project.",
+    "name": "create_receivable_2"
+  },
+  {
+    "description": "Deletes a receivable.",
+    "name": "delete_receivable_2"
+  },
+  {
+    "description": "Updates a receivable.",
+    "name": "update_receivable_2"
+  },
+  {
+    "description": "Updates volume for a project.",
+    "name": "update_volume"
+  },
+  {
+    "description": "Returns finance information for a quote.",
+    "name": "get_finance_3"
+  },
+  {
+    "description": "Deletes a payable.",
+    "name": "delete_payable_3"
+  },
+  {
+    "description": "Updates a payable.",
+    "name": "update_payable_3"
+  },
+  {
+    "description": "Adds a receivable to a quote.",
+    "name": "create_receivable_3"
+  },
+  {
+    "description": "Deletes a receivable.",
+    "name": "delete_receivable_3"
+  },
+  {
+    "description": "Updates a receivable.",
+    "name": "update_receivable_3"
+  }
+]
+}

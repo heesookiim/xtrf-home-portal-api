@@ -1,0 +1,24 @@
+{
+  "server": {
+    "url": "https://presentation.s.xtrf.eu/home-api"
+  },
+  "authentication": [
+  {
+    "schema_parameters": {
+      "in": "header"
+    },
+    "type": "apiKey",
+    "value": "API_KEY"
+  }
+],
+  "operations": [
+  {
+    "description": "Creates a new language combination for a given project without creating a task.",
+    "name": "create_language_combination"
+  },
+  {
+    "description": "Creates a new language combination for a given quote without creating a task.",
+    "name": "create_language_combination_1"
+  }
+]
+}

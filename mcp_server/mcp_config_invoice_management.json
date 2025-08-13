@@ -1,0 +1,124 @@
+{
+  "server": {
+    "url": "https://presentation.s.xtrf.eu/home-api"
+  },
+  "authentication": [
+  {
+    "schema_parameters": {
+      "in": "header"
+    },
+    "type": "apiKey",
+    "value": "API_KEY"
+  }
+],
+  "operations": [
+  {
+    "description": "Lists all client invoices in all statuses (including not ready and drafts) that have been updated since a specific date.",
+    "name": "get_all"
+  },
+  {
+    "description": "Creates a new invoice from tasks. Tasks are grouped by client and currency, therefore multiple invoices can be created.If any of the tasks cannot be invoiced (ie. it is already invoiced, not invoiceable, not associated with a project) then an error is reported.",
+    "name": "create_1"
+  },
+  {
+    "description": "Generates client invoices\u0027 documents.",
+    "name": "download_documents"
+  },
+  {
+    "description": "Returns client invoices\u0027 internal identifiers.",
+    "name": "get_all_ids"
+  },
+  {
+    "description": "Removes a client invoice.",
+    "name": "delete_1"
+  },
+  {
+    "description": "Returns client invoice details.",
+    "name": "get_by_id"
+  },
+  {
+    "description": "Returns dates of a given client invoice.",
+    "name": "get_dates"
+  },
+  {
+    "description": "Generates client invoice document (PDF).",
+    "name": "get_document"
+  },
+  {
+    "description": "Duplicate client invoice.",
+    "name": "duplicate"
+  },
+  {
+    "description": "Duplicate client invoice as pro forma.",
+    "name": "duplicate_as_pro_forma"
+  },
+  {
+    "description": "Returns payment terms of a given client invoice.",
+    "name": "get_payment_terms"
+  },
+  {
+    "description": "Returns all payments for the client invoice.",
+    "name": "get_payments"
+  },
+  {
+    "description": "Adds a new payment to the client invoice. The invoice payment status (Not Paid, Partially Paid, Fully Paid) is automatically recalculated.",
+    "name": "create_payment"
+  },
+  {
+    "description": "Sends reminder.",
+    "name": "send_reminder"
+  },
+  {
+    "description": "Lists all vendor invoices in all statuses (including not ready and drafts) that have been updated since a specific date.",
+    "name": "get_all_2"
+  },
+  {
+    "description": "Creates a new invoice from jobs. Jobs are grouped by provider and currency, therefore multiple invoices can be created.If any of the jobs cannot be invoiced (ie. it is already invoiced) then an error is reported.",
+    "name": "create_4"
+  },
+  {
+    "description": "Returns vendor invoices\u0027 internal identifiers.",
+    "name": "get_all_ids_3"
+  },
+  {
+    "description": "Removes a provider invoice.",
+    "name": "delete_6"
+  },
+  {
+    "description": "Returns provider invoice details.",
+    "name": "get_by_id_3"
+  },
+  {
+    "description": "Generates provider invoice document (PDF).",
+    "name": "get_document_1"
+  },
+  {
+    "description": "Returns all payments for the vendor invoice.",
+    "name": "get_payments_1"
+  },
+  {
+    "description": "Creates a new payment on the vendor account and assigns the payment to the invoice.",
+    "name": "create_payment_1"
+  },
+  {
+    "description": "Sends a provider invoice.",
+    "name": "send"
+  },
+  {
+    "description": "Changes invoice status to given status.",
+    "name": "set_status"
+  },
+  {
+    "description": "Adds a payable.",
+    "name": "create_payable_1"
+  },
+  {
+    "description": "Deletes a receivable.",
+    "name": "delete_receivable_1"
+  },
+  {
+    "description": "Deletes a receivable.",
+    "name": "delete_receivable_3"
+  }
+]
+}
